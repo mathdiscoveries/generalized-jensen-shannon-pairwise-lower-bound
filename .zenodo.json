@@ -1,0 +1,69 @@
+{
+  "upload_type": "software",
+  "title": "Sharp Lower Bound Comparing Generalized and Average Pairwise Jensen-Shannon Divergence",
+  "creators": [
+    {
+      "name": "Hughes, Tyler B.",
+      "orcid": "0000-0001-6221-9014"
+    }
+  ],
+  "license": "Apache-2.0",
+  "description": "Standalone pure-kernel Lean 4 + Mathlib formalization proving 4 theorems unconditionally: for every integer m >= 3 and every collection of m finite probability distributions P_1, ..., P_m on Fin k, the uniform-weight generalized Jensen-Shannon divergence satisfies I_unif(P) >= (m - 1) log_2(m / (m - 1)) * avgPairwiseJS(P); exact identity at m = 2; exact coordinate sharpness at (0, 1, ..., 1) for every m >= 3; and universal distribution-level sharpness on binary probability channels showing no constant C > (m - 1) log_2(m / (m - 1)) holds for any m >= 3. Generated and checked by AI systems. No human mathematician has yet refereed the proof.",
+  "keywords": [
+    "Lean 4",
+    "Mathlib",
+    "formal verification",
+    "information theory",
+    "Jensen-Shannon divergence",
+    "mutual information",
+    "convex inequalities",
+    "Palomar Registry"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://mathdiscoveries.org/results/generalized-jensen-shannon-pairwise-lower-bound",
+      "relation": "isSupplementTo",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1706.02419",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1904.04017",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1912.00610",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2601.08929",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://doi.org/10.1109/18.61115",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1007/BF00537520",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.3390/e23040464",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1186/1029-242X-2011-101",
+      "relation": "references",
+      "resource_type": "publication-article"
+    }
+  ]
+}

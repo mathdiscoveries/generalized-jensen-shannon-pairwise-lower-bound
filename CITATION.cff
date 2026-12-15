@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use or cite this Lean 4 formalization, please cite it using the metadata below."
+type: software
+title: "Sharp Lower Bound Comparing Generalized and Average Pairwise Jensen-Shannon Divergence"
+authors:
+  - family-names: "Hughes"
+    given-names: "Tyler B."
+    orcid: "https://orcid.org/0000-0001-6221-9014"
+license: "Apache-2.0"
+url: "https://mathdiscoveries.org/results/generalized-jensen-shannon-pairwise-lower-bound"

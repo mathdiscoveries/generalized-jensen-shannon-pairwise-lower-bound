@@ -1,0 +1,151 @@
+{
+  "definitions": [
+    {
+      "kind": "def",
+      "name": "GeneralizedJSDLowerBound.IsProbChannel",
+      "type": "{m k : ℕ} → (Fin m → Fin k → ℝ) → Prop",
+      "value": "fun {m k : ℕ} (P : Fin m → Fin k → ℝ) => (∀ (i : Fin m) (y : Fin k), 0 ≤ P i y) ∧ ∀ (i : Fin m), ∑ y : Fin k, P i y = 1"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "equations": [
+        {
+          "cast_targets": [
+            "Nat.cast : ℕ → ℝ"
+          ],
+          "name": "GeneralizedJSDLowerBound.avgPairJSCoord.eq_1",
+          "statement": "∀ (m : ℕ) (x : Fin m → ℝ), GeneralizedJSDLowerBound.avgPairJSCoord m x = (∑ i : Fin m, ∑ j : Fin m, ((GeneralizedJSDLowerBound.xlogx (x i) + GeneralizedJSDLowerBound.xlogx (x j)) / 2 - GeneralizedJSDLowerBound.xlogx ((x i + x j) / 2))) / ((↑m : ℝ) * ((↑m : ℝ) - 1))"
+        }
+      ],
+      "kind": "def",
+      "name": "GeneralizedJSDLowerBound.avgPairJSCoord",
+      "type": "(m : ℕ) → (Fin m → ℝ) → ℝ",
+      "value": "fun (m : ℕ) (x : Fin m → ℝ) =>\n  (∑ i : Fin m,\n      ∑ j : Fin m,\n        ((GeneralizedJSDLowerBound.xlogx (x i) + GeneralizedJSDLowerBound.xlogx (x j)) / 2 -\n          GeneralizedJSDLowerBound.xlogx ((x i + x j) / 2))) /\n    (↑m * (↑m - 1))",
+      "value_typed": "fun (m : ℕ) (x : Fin m → ℝ) =>\n  (∑ i : Fin m,\n      ∑ j : Fin m,\n        ((GeneralizedJSDLowerBound.xlogx (x i) + GeneralizedJSDLowerBound.xlogx (x j)) / 2 -\n          GeneralizedJSDLowerBound.xlogx ((x i + x j) / 2))) /\n    ((↑m : ℝ) * ((↑m : ℝ) - 1))"
+    },
+    {
+      "kind": "def",
+      "name": "GeneralizedJSDLowerBound.avgPairJSDist",
+      "type": "{m k : ℕ} → (Fin m → Fin k → ℝ) → ℝ",
+      "value": "fun {m k : ℕ} (P : Fin m → Fin k → ℝ) => ∑ y : Fin k, GeneralizedJSDLowerBound.avgPairJSCoord m fun (i : Fin m) => P i y"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "GeneralizedJSDLowerBound.gjsCoord",
+      "type": "(m : ℕ) → (Fin m → ℝ) → ℝ",
+      "value": "fun (m : ℕ) (x : Fin m → ℝ) =>\n  (∑ i : Fin m, GeneralizedJSDLowerBound.xlogx (x i)) / ↑m - GeneralizedJSDLowerBound.xlogx ((∑ i : Fin m, x i) / ↑m)",
+      "value_typed": "fun (m : ℕ) (x : Fin m → ℝ) =>\n  (∑ i : Fin m, GeneralizedJSDLowerBound.xlogx (x i)) / (↑m : ℝ) -\n    GeneralizedJSDLowerBound.xlogx ((∑ i : Fin m, x i) / (↑m : ℝ))"
+    },
+    {
+      "kind": "def",
+      "name": "GeneralizedJSDLowerBound.gjsDist",
+      "type": "{m k : ℕ} → (Fin m → Fin k → ℝ) → ℝ",
+      "value": "fun {m k : ℕ} (P : Fin m → Fin k → ℝ) => ∑ y : Fin k, GeneralizedJSDLowerBound.gjsCoord m fun (i : Fin m) => P i y"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "GeneralizedJSDLowerBound.it01Const",
+      "type": "ℕ → ℝ",
+      "value": "fun (m : ℕ) => (↑m - 1) * Real.log (↑m / (↑m - 1)) / Real.log 2",
+      "value_typed": "fun (m : ℕ) => ((↑m : ℝ) - 1) * Real.log ((↑m : ℝ) / ((↑m : ℝ) - 1)) / Real.log 2"
+    },
+    {
+      "kind": "def",
+      "name": "GeneralizedJSDLowerBound.xlogx",
+      "type": "ℝ → ℝ",
+      "value": "fun (u : ℝ) => u * Real.log u"
+    }
+  ],
+  "footguns": [
+    {
+      "declaration": "GeneralizedJSDLowerBound.avgPairJSCoord",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "GeneralizedJSDLowerBound.gjsCoord",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "GeneralizedJSDLowerBound.it01Const",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "GeneralizedJSDLowerBound.it01Const",
+      "details": [
+        "Real.log"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "GeneralizedJSDLowerBound.it01_coord_sharp_universal",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "GeneralizedJSDLowerBound.it01_coord_sharp_universal",
+      "details": [
+        "Real.log"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "GeneralizedJSDLowerBound.xlogx",
+      "details": [
+        "Real.log"
+      ],
+      "kind": "junk_value_api"
+    }
+  ],
+  "kind": "fidelity-packet",
+  "schema_version": 1,
+  "spec_module": "Challenge",
+  "theorems": [
+    {
+      "name": "GeneralizedJSDLowerBound.gjs_ge_const_mul_avg_pairwise_js",
+      "statement": "∀ (m k : ℕ), 3 ≤ m → ∀ (P : Fin m → Fin k → ℝ), GeneralizedJSDLowerBound.IsProbChannel P → GeneralizedJSDLowerBound.it01Const m * GeneralizedJSDLowerBound.avgPairJSDist P ≤ GeneralizedJSDLowerBound.gjsDist P",
+      "statement_sha256": "34eb876bcd28ad6d70eee10b2ce89b8bd01c9ef7c8ef002cbc62488283bcd232"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "GeneralizedJSDLowerBound.it01_coord_sharp_universal",
+      "statement": "∀ (m : ℕ),\n  3 ≤ m →\n    have x := fun (i : Fin m) => if ↑i = 0 then 0 else 1;\n    GeneralizedJSDLowerBound.gjsCoord m x = GeneralizedJSDLowerBound.it01Const m * GeneralizedJSDLowerBound.avgPairJSCoord m x ∧ GeneralizedJSDLowerBound.avgPairJSCoord m x = Real.log 2 / ↑m",
+      "statement_sha256": "60da5f87ec53146f38fdf17844f9c3434079860b6b673fb59ab84ae78b580af6",
+      "statement_typed": "∀ (m : ℕ),\n  3 ≤ m →\n    have x := fun (i : Fin m) => if (↑i : ℕ) = 0 then 0 else 1;\n    GeneralizedJSDLowerBound.gjsCoord m x = GeneralizedJSDLowerBound.it01Const m * GeneralizedJSDLowerBound.avgPairJSCoord m x ∧ GeneralizedJSDLowerBound.avgPairJSCoord m x = Real.log 2 / (↑m : ℝ)"
+    },
+    {
+      "name": "GeneralizedJSDLowerBound.it01_dist_sharp_universal",
+      "statement": "∀ (m : ℕ), 3 ≤ m → ∀ (C : ℝ), GeneralizedJSDLowerBound.it01Const m < C → ∃ (P : Fin m → Fin 2 → ℝ), GeneralizedJSDLowerBound.IsProbChannel P ∧ GeneralizedJSDLowerBound.gjsDist P < C * GeneralizedJSDLowerBound.avgPairJSDist P",
+      "statement_sha256": "c592f25631c7af52255ca0c4951c7e9e74f678484aadd94e4f339d6eec4df1d5"
+    },
+    {
+      "name": "GeneralizedJSDLowerBound.it01_m2_identity",
+      "statement": "∀ (k : ℕ) (P : Fin 2 → Fin k → ℝ), GeneralizedJSDLowerBound.gjsDist P = GeneralizedJSDLowerBound.avgPairJSDist P",
+      "statement_sha256": "f837be1a9cd232ef59d5568b01c101c828b9997e20c0305c2f755934a9583fe1"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+# Sharp Lower Bound Comparing Generalized and Average Pairwise Jensen–Shannon Divergence
+
+Lean 4 + Mathlib formalization packaged for the Palomar Registry.
+
+- **Author / Maintainer:** Tyler B. Hughes
+- **Companion page:** https://mathdiscoveries.org/results/generalized-jensen-shannon-pairwise-lower-bound
+- **Toolchain:** `leanprover/lean4:v4.35.0` (Mathlib `v4.35.0`)
+- **Coverage:** **4 of 4 (100%)** compared theorems (**4 of 4** main results, **4 of 4** abstract claims), `12` axiom-audited declarations (`7` specification definitions, `4` compared theorems, and the core coordinatewise inequality `coord_ineq_all`) in `GeneralizedJSDLowerBound/Verify.lean`, `18` public kernel-checked tests and hypothesis-satisfiability witnesses in `GeneralizedJSDLowerBound/Sanity.lean`, `0` `sorry` outside `Challenge.lean`, `0` `native_decide`; the `12` declarations queried in `GeneralizedJSDLowerBound/Verify.lean` and every declaration their proof terms reference use only the standard Lean axioms `{propext, Classical.choice, Quot.sound}` (the four `sorry` placeholders in the statement-only `Challenge.lean` introduce `sorryAx` there and are not covered by this guarantee).
+- **Disclosure:** Generated and checked by AI systems. No human mathematician has yet refereed the proof.
+
+## Structure
+
+- `Challenge.lean`: Standalone Palomar Comparator specification exposing `7` tactic-free public definitions (`xlogx`, `gjsCoord`, `avgPairJSCoord`, `gjsDist`, `avgPairJSDist`, `it01Const`, `IsProbChannel`) and `4` compared theorems (`gjs_ge_const_mul_avg_pairwise_js`, `it01_m2_identity`, `it01_coord_sharp_universal`, `it01_dist_sharp_universal`).
+- `Solution.lean`: Re-exports `GeneralizedJSDLowerBound` with complete pure-kernel proofs matching `Challenge.lean` (`comparator.json`).
+- `GeneralizedJSDLowerBound/Defs.lean`: Tactic-free public definitions matching `Challenge.lean` verbatim.
+- `GeneralizedJSDLowerBound/Sharpness.lean`: Pure-kernel proofs of the `m = 2` identity (`it01_m2_identity`), universal coordinate sharpness at `(0, 1, ..., 1)` (`it01_coord_sharp_universal`), and universal distribution-level sharpness on binary channels (`it01_dist_sharp_universal`).
+- `GeneralizedJSDLowerBound/LeaveOneOut.lean`: Pure-kernel leave-one-out induction proof of `coord_ineq_all` and the main theorem `gjs_ge_const_mul_avg_pairwise_js` (via leave-one-out pairwise averaging, 1-homogeneity separation, the half-convex-function principle on `[1, n + 1]`, an exact rational second-derivative single-sign-change identity on `(0, 1)`, and endpoint continuity closing the concave-then-convex split on `[0, 1]`).
+- `GeneralizedJSDLowerBound/Sanity.lean`: Affirmative and negative tests for all `7` public definitions (`14` tests) plus `4` hypothesis-satisfiability witnesses covering all `4` compared theorems (`18` public sanity theorems total).
+- `GeneralizedJSDLowerBound/Verify.lean`: `#print axioms` audit on the `12` explicitly queried declarations (`7` specification definitions, `4` compared theorems, and `coord_ineq_all`), verifying axioms for those declarations and every helper declaration referenced in their proof terms.
+
+## Building Locally
+
+```bash
+lake build
+lake env lean GeneralizedJSDLowerBound/Verify.lean
+```
+
+## Prior Work
+
+Related background works logged in the companion archive (https://mathdiscoveries.org/results/generalized-jensen-shannon-pairwise-lower-bound; each entry says whether its full text was read):
+
+- **Jianhua Lin (1991),** *Divergence Measures Based on the Shannon Entropy*, IEEE Trans. Inform. Theory 37(1), 145–151, DOI `10.1109/18.61115` — Defines the weighted generalized Jensen–Shannon divergence (Section V, eq. (5.1)) and bounds the $m$-class Bayes error through it (Theorems 6 and 7) (full text read from a library copy).
+- **Robin Sibson (1969),** *Information Radius*, Z. Wahrscheinlichkeitstheorie verw. Gebiete 14, 149–160, DOI `10.1007/BF00537520` — Defines the information radius (Definition 2.1); at equal weights and order 1 its unique center is the mixture (Theorem 2.2) and $I_{\mathrm{unif}}(P)$ is $\ln 2$ times the radius $K_1$, with range bounds in Lemma 2.5 and Theorems 2.8 and 2.9 (full text read from a library copy; no pairwise comparison).
+- **Darío García-García and Robert C. Williamson (2012),** *Divergences and Risks for Multiclass Experiments*, Proc. 25th COLT, JMLR W&CP 23, 28.1–28.20 (https://proceedings.mlr.press/v23/garcia12.html) — Multidistribution $f$-divergences linked to multiclass Bayes risks, with data processing and range bounds (Theorems 4 and 13; full text read; no constant comparison with average pairwise Jensen–Shannon divergence).
+- **Frank Nielsen (2021),** *On a Variational Definition for the Jensen–Shannon Symmetrization of Distances Based on the Information Radius*, Entropy 23(4), 464, DOI `10.3390/e23040464` (`arXiv:2102.09728`) — Restates the information-radius variational form of Jensen–Shannon divergence (Section 2, Theorem 1 and Proposition 1; checked).
+- **Artemy Kolchinsky and Brendan D. Tracey (2017),** *Estimating Mixture Entropy with Pairwise Distances*, Entropy 19(7), 361 (`arXiv:1706.02419`) — Bounds mixture entropy using log-sum-exp pairwise Chernoff alpha-divergence and KL divergence (checked).
+- **Frank Nielsen (2019),** *On the Jensen–Shannon Symmetrization of Distances Relying on Abstract Means*, Entropy 21(5), 485 (`arXiv:1904.04017`) — Contextual background on abstract-mean Jensen–Shannon symmetrizations (checked; unrelated to the sharp uniform pairwise lower bound).
+- **Frank Nielsen (2020),** *On a Generalization of the Jensen–Shannon Divergence and the Jensen–Shannon Centroid*, Entropy 22(2), 221 (`arXiv:1912.00610`) — Contextual background on skew Jensen–Shannon centroids (checked; unrelated to the sharp uniform pairwise lower bound).
+- **Zachary Robertson (2026),** *A Global Characterization of f-Divergences Yielding PSD Mutual-Information Matrices* (`arXiv:2601.08929`) — Contextual background on PSD mutual-information Gram matrices of f-divergences (checked).
+- **Jop Briët and Peter Harremoës (2009),** *Properties of Classical and Quantum Jensen–Shannon Divergence*, Phys. Rev. A 79, 052311, DOI `10.1103/PhysRevA.79.052311` (`arXiv:0806.4472`) — Isometric Hilbert-space embedding of $\sqrt{\mathrm{JS}}$ (Theorem 4; checked).
+- **David H. Wolpert (2004),** *Metrics for More Than Two Points at Once* (`arXiv:nlin/0404032`) — Multi-distribution Jensen–Shannon divergence (Section III, Example 11; checked).
+- **Igal Sason and Sergio Verdú (2016),** *f-Divergence Inequalities*, IEEE Trans. Inform. Theory 62(11), 5973–6006, DOI `10.1109/TIT.2016.2603151` (`arXiv:1508.00335`) — Survey of pairwise $f$-divergence inequalities (checked).
+- **James Melbourne, Saurav Talukdar, Shreyas Bhaban, Mokshay Madiman, and Murti V. Salapaka (2022),** *The Differential Entropy of Mixtures: New Bounds and Applications*, IEEE Trans. Inform. Theory, DOI `10.1109/TIT.2022.3140661` (`arXiv:1805.11257`) — Upper bound on entropy concavity deficit via total variation (Theorem I.1; checked).
+- **Tomohiro Nishiyama and Igal Sason (2020),** *On Relations Between the Relative Entropy and $\chi^2$-Divergence, Generalizations and Applications*, Entropy 22(5), 563, DOI `10.3390/e22050563` (`arXiv:2004.11197`) — Upper bound on $m$-distribution entropy concavity deficit via pairwise relative entropies (Corollary 4; checked).
+- **Vasile Cîrtoaje and Alina Simona Baiesu (2011),** *An extension of Jensen's discrete inequality to half convex functions*, J. Inequal. Appl. 2011, 101, DOI `10.1186/1029-242X-2011-101` — Half-convex-function method associated with the reduction in `LeaveOneOut.lean` (located by metadata only; not read and not relied on: the reduction is proved in full in `half_convex_sum`).
+
+Note: Checksums printed in the paper or companion dossier identify the audited source files as of that document's build. `READER_CHECKSUMS.json` maps each shipped file whose bytes differ from those digests to the copy supplied here: `reader_sha256` is the digest of the shipped file in this repository, `source_sha256` is the pre-export source digest before reader-copy edits, and `dossier_sha256` records the pre-edit dossier digest for Lean files whose comments changed after the dossier was built while their Lean code stayed identical. Verification receipts and fidelity manifests (`receipt.json`, `fidelity.json`) are reissued on recertification and do not carry `dossier_sha256` entries in `READER_CHECKSUMS.json` (and appear there only when reader-copy sanitization modifies them), so their digests can differ from the printed ones.

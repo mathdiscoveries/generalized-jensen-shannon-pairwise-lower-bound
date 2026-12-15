@@ -1,0 +1,227 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Sharp Lower Bound Comparing Generalized and Average Pairwise Jensen-Shannon Divergence"
+  description: >-
+    This Lean 4 + Mathlib formalization proves 4 theorems unconditionally in pure
+    kernel: for every integer m >= 3, every finite alphabet Fin k, and every
+    row-stochastic collection P of m probability distributions on Fin k, the
+    uniform-weight generalized Jensen-Shannon divergence satisfies
+    I_unif(P) >= (m - 1) log_2(m / (m - 1)) * avgPairwiseJS(P); exact identity
+    I_unif(P) = avgPairwiseJS(P) at m = 2; exact coordinate sharpness at
+    (0, 1, ..., 1) for every m >= 3; and universal distribution-level sharpness
+    on binary channels showing no constant C > (m - 1) log_2(m / (m - 1)) holds
+    for any m >= 3.
+    https://mathdiscoveries.org/results/generalized-jensen-shannon-pairwise-lower-bound
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["math.PR", "math.IT", "math.CA"]
+  msc2020: ["94A17", "26D15", "60E15"]
+
+sources:
+  - title: "Sharp Lower Bound Comparing Generalized and Average Pairwise Jensen-Shannon Divergence"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://mathdiscoveries.org/results/generalized-jensen-shannon-pairwise-lower-bound"
+    type: paper
+    location: "https://mathdiscoveries.org/results/generalized-jensen-shannon-pairwise-lower-bound"
+    relationship: formalizes
+    author_endorsement: participated
+    note: "Companion catalog record (https://mathdiscoveries.org/results/generalized-jensen-shannon-pairwise-lower-bound). Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+  - title: "Divergence Measures Based on the Shannon Entropy"
+    authors:
+      - "Jianhua Lin"
+    id: "doi:10.1109/18.61115"
+    type: paper
+    location: "https://doi.org/10.1109/18.61115"
+    relationship: background
+    author_endorsement: n/a
+    note: "IEEE Trans. Inform. Theory 37(1) (1991), 145-151. Defines the weighted generalized Jensen-Shannon divergence (Section V, eq. (5.1)) and bounds the m-class Bayes error through it (Theorems 6 and 7); full text read from a library copy."
+  - title: "Information Radius"
+    authors:
+      - "Robin Sibson"
+    id: "doi:10.1007/BF00537520"
+    type: paper
+    location: "https://doi.org/10.1007/BF00537520"
+    relationship: background
+    author_endorsement: n/a
+    note: "Z. Wahrscheinlichkeitstheorie verw. Gebiete 14 (1969), 149-160. Defines the information radius (Definition 2.1); at equal weights and order 1 the unique center is the mixture (Theorem 2.2), so I_unif(P) is ln 2 times K_1; range bounds in Lemma 2.5 and Theorems 2.8, 2.9. Full text read from a library copy; no pairwise comparison."
+  - title: "Divergences and Risks for Multiclass Experiments"
+    authors:
+      - "Darío García-García"
+      - "Robert C. Williamson"
+    id: "https://proceedings.mlr.press/v23/garcia12.html"
+    type: paper
+    location: "https://proceedings.mlr.press/v23/garcia12.html"
+    relationship: background
+    author_endorsement: n/a
+    note: "Proc. 25th Annual Conference on Learning Theory, JMLR W&CP 23 (2012), 28.1-28.20. Multidistribution f-divergences and multiclass Bayes risks (Theorems 4 and 13; full text read; no constant comparison with average pairwise JS)."
+  - title: "On a Variational Definition for the Jensen-Shannon Symmetrization of Distances Based on the Information Radius"
+    authors:
+      - "Frank Nielsen"
+    id: "doi:10.3390/e23040464"
+    type: paper
+    location: "https://doi.org/10.3390/e23040464"
+    relationship: background
+    author_endorsement: n/a
+    note: "Entropy 23(4) (2021), 464; arXiv:2102.09728. Restates the information-radius variational form (Section 2, Theorem 1 and Proposition 1; checked)."
+  - title: "Estimating Mixture Entropy with Pairwise Distances"
+    authors:
+      - "Artemy Kolchinsky"
+      - "Brendan D. Tracey"
+    id: "arXiv:1706.02419"
+    type: paper
+    location: "https://arxiv.org/abs/1706.02419"
+    relationship: background
+    author_endorsement: n/a
+    note: "Entropy 19(7) (2017), 361. Pairwise Chernoff and KL mixture-entropy bounds (checked)."
+  - title: "On the Jensen-Shannon Symmetrization of Distances Relying on Abstract Means"
+    authors:
+      - "Frank Nielsen"
+    id: "arXiv:1904.04017"
+    type: paper
+    location: "https://arxiv.org/abs/1904.04017"
+    relationship: background
+    author_endorsement: n/a
+    note: "Entropy 21(5) (2019), 485. Abstract-mean generalizations of Jensen-Shannon divergence (checked)."
+  - title: "On a Generalization of the Jensen-Shannon Divergence and the Jensen-Shannon Centroid"
+    authors:
+      - "Frank Nielsen"
+    id: "arXiv:1912.00610"
+    type: paper
+    location: "https://arxiv.org/abs/1912.00610"
+    relationship: background
+    author_endorsement: n/a
+    note: "Entropy 22(2) (2020), 221. Contextual background on skew generalized Jensen-Shannon divergence and centroids (checked)."
+  - title: "A Global Characterization of f-Divergences Yielding PSD Mutual-Information Matrices"
+    authors:
+      - "Zachary Robertson"
+    id: "arXiv:2601.08929"
+    type: paper
+    location: "https://arxiv.org/abs/2601.08929"
+    relationship: background
+    author_endorsement: n/a
+    note: "arXiv:2601.08929v3 (2026). Contextual background on positive-semidefinite mutual-information Gram matrices of f-divergences (checked)."
+  - title: "Properties of Classical and Quantum Jensen-Shannon Divergence"
+    authors:
+      - "Jop Briët"
+      - "Peter Harremoës"
+    id: "arXiv:0806.4472"
+    type: paper
+    location: "https://arxiv.org/abs/0806.4472"
+    relationship: background
+    author_endorsement: n/a
+    note: "Phys. Rev. A 79 (2009), 052311; DOI 10.1103/PhysRevA.79.052311. Isometric Hilbert-space embedding of sqrt(JS) (Theorem 4; full text checked)."
+  - title: "Metrics for More Than Two Points at Once"
+    authors:
+      - "David H. Wolpert"
+    id: "arXiv:nlin/0404032"
+    type: paper
+    location: "https://arxiv.org/abs/nlin/0404032"
+    relationship: background
+    author_endorsement: n/a
+    note: "Preprint (2004; Section III Example 11 on multi-distribution Jensen-Shannon divergence; full text checked)."
+  - title: "f-Divergence Inequalities"
+    authors:
+      - "Igal Sason"
+      - "Sergio Verdú"
+    id: "arXiv:1508.00335"
+    type: paper
+    location: "https://arxiv.org/abs/1508.00335"
+    relationship: background
+    author_endorsement: n/a
+    note: "IEEE Trans. Inform. Theory 62(11) (2016), 5973-6006; DOI 10.1109/TIT.2016.2603151. Survey of pairwise f-divergence inequalities (full text checked)."
+  - title: "The Differential Entropy of Mixtures: New Bounds and Applications"
+    authors:
+      - "James Melbourne"
+      - "Saurav Talukdar"
+      - "Shreyas Bhaban"
+      - "Mokshay Madiman"
+      - "Murti V. Salapaka"
+    id: "arXiv:1805.11257"
+    type: paper
+    location: "https://arxiv.org/abs/1805.11257"
+    relationship: background
+    author_endorsement: n/a
+    note: "IEEE Trans. Inform. Theory (2022); DOI 10.1109/TIT.2022.3140661. Upper bound on entropy concavity deficit via total variation (Theorem I.1; full text checked)."
+  - title: "On Relations Between the Relative Entropy and chi^2-Divergence, Generalizations and Applications"
+    authors:
+      - "Tomohiro Nishiyama"
+      - "Igal Sason"
+    id: "arXiv:2004.11197"
+    type: paper
+    location: "https://arxiv.org/abs/2004.11197"
+    relationship: background
+    author_endorsement: n/a
+    note: "Entropy 22(5) (2020), 563; DOI 10.3390/e22050563. Upper bound on m-distribution entropy concavity deficit via pairwise relative entropies (Corollary 4; full text checked)."
+  - title: "An extension of Jensen's discrete inequality to half convex functions"
+    authors:
+      - "Vasile Cîrtoaje"
+      - "Alina Simona Baiesu"
+    id: "doi:10.1186/1029-242X-2011-101"
+    type: paper
+    location: "https://doi.org/10.1186/1029-242X-2011-101"
+    relationship: background
+    author_endorsement: n/a
+    note: "J. Inequal. Appl. 2011, article 101. Half-convex-function method associated with the reduction in LeaveOneOut.lean; located by metadata only, not read and not relied on (the reduction is proved in full in half_convex_sum)."
+
+related_formalizations: []
+
+status:
+  scope: "Lean 4 + Mathlib formalization (zero sorry in Solution.lean and the audited library, zero native_decide, standard axioms only; Challenge.lean intentionally holds the 4 Palomar Comparator specification sorry placeholders). Proves all 4 of 4 compared claims (4 of 4 main results, 4 of 4 abstract claims; 12 explicitly queried declarations — 7 specification definitions, 4 compared theorems, and coord_ineq_all — audited in Verify.lean) unconditionally in pure-kernel Lean 4."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
+
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "AI systems"
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with local Lean 4 kernel checking (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library, while Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission); individual AI model versions and session logs are unrecorded in this archive."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "cloud and local machines"
+      prompting_notes: "The human author selected the problem scope, built and operated the automated workflow, and curated the repository; automated AI systems carried out mathematical discovery, proof drafting, Lean 4 formalization, and statement-fidelity checks, while local mechanical proof checking was performed by the Lean 4 kernel (lake build and Verify.lean axiom checks); independent Palomar Comparator verification and automated editorial review take place in the Palomar submission pipeline after submission."
+  spend_usd: "not tracked"
+  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the archive without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (lake build and Verify.lean axiom checks on Solution.lean and the library) performed local mechanical proof checking. No human mathematician has yet refereed the proof."
+
+fidelity:
+  divergences: "All 4 of 4 compared theorems (4 of 4 main results, 4 of 4 abstract claims) are proved unconditionally in pure-kernel Lean 4 with zero external hypotheses and zero unformalized ledger claims."
+
+review:
+  status: agent-reviewed
+  reviewers:
+    - "AI systems (automated statement-fidelity assessment)"
+  notes: "Checked via GeneralizedJSDLowerBound/Verify.lean and GeneralizedJSDLowerBound/Sanity.lean (12 explicitly queried declarations — 7 specification definitions, 4 compared theorems, and coord_ineq_all — in Verify.lean; 18 public Sanity theorems covering all 7 public definitions and all 4 compared theorems; zero sorry, zero native_decide, and standard axioms only in Solution.lean and the audited library; Challenge.lean intentionally holds the 4 Palomar Comparator specification sorry placeholders). Independent Palomar Comparator verification and automated editorial review take place in the Palomar submission pipeline after submission. An automated statement-fidelity assessment recorded in GeneralizedJSDLowerBound/fidelity.json maps all 4 formal Lean theorem statements against their informal mathematical statements, together with hypothesis-satisfiability witness references and all footgun signoffs. No human mathematician has yet refereed the proof."
+
+alignment:
+  namespace: "GeneralizedJSDLowerBound"
+  statements:
+    - source: "C01 (Challenge.lean)"
+      lean: "GeneralizedJSDLowerBound.gjs_ge_const_mul_avg_pairwise_js"
+      module: "Challenge"
+      status: proved
+      note: "Main sharp lower bound: for every integer m >= 3, finite alphabet Fin k, and row-stochastic probability channel P, it01Const m * avgPairJSDist P <= gjsDist P."
+    - source: "C02 (Challenge.lean)"
+      lean: "GeneralizedJSDLowerBound.it01_m2_identity"
+      module: "Challenge"
+      status: proved
+      note: "Exact m = 2 normalization: gjsDist P = avgPairJSDist P identically for every k and P : Fin 2 -> Fin k -> R."
+    - source: "C03 (Challenge.lean)"
+      lean: "GeneralizedJSDLowerBound.it01_coord_sharp_universal"
+      module: "Challenge"
+      status: proved
+      note: "Universal coordinate sharpness: for every m >= 3, the boundary vector (0, 1, ..., 1) attains gjsCoord m x = it01Const m * avgPairJSCoord m x and avgPairJSCoord m x = Real.log 2 / m."
+    - source: "C04 (Challenge.lean)"
+      lean: "GeneralizedJSDLowerBound.it01_dist_sharp_universal"
+      module: "Challenge"
+      status: proved
+      note: "Universal distribution-level sharpness: for every m >= 3 and C > it01Const m, there exists a binary probability channel P : Fin m -> Fin 2 -> R with gjsDist P < C * avgPairJSDist P."

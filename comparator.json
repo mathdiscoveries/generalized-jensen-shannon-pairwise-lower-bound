@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "GeneralizedJSDLowerBound.gjs_ge_const_mul_avg_pairwise_js",
+    "GeneralizedJSDLowerBound.it01_m2_identity",
+    "GeneralizedJSDLowerBound.it01_coord_sharp_universal",
+    "GeneralizedJSDLowerBound.it01_dist_sharp_universal"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

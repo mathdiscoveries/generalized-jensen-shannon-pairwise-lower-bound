@@ -1,0 +1,824 @@
+{
+  "status": "PASS",
+  "verify_file": "GeneralizedJSDLowerBound/Verify.lean",
+  "declarations_verified": 12,
+  "axioms_stdout_sha256": "47117745bc3c7dc21dfce64183f7ed5d74996e0fa03b4c1033a33a11ca5d510b",
+  "kernel_bound": true,
+  "spec_footguns": [
+    {
+      "file": "Challenge.lean",
+      "line": 28,
+      "kind": "division_operator",
+      "declaration": "GeneralizedJSDLowerBound.avgPairJSCoord",
+      "snippet": "(∑ i, ∑ j, ((xlogx (x i) + xlogx (x j)) / 2 - xlogx ((x i + x j) / 2))) /",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 28,
+      "kind": "nat_truncating_sub",
+      "declaration": "GeneralizedJSDLowerBound.avgPairJSCoord",
+      "snippet": "(∑ i, ∑ j, ((xlogx (x i) + xlogx (x j)) / 2 - xlogx ((x i + x j) / 2))) /",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 23,
+      "kind": "division_operator",
+      "declaration": "GeneralizedJSDLowerBound.gjsCoord",
+      "snippet": "(∑ i, xlogx (x i)) / (m : ℝ) - xlogx ((∑ i, x i) / (m : ℝ))",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 23,
+      "kind": "nat_truncating_sub",
+      "declaration": "GeneralizedJSDLowerBound.gjsCoord",
+      "snippet": "(∑ i, xlogx (x i)) / (m : ℝ) - xlogx ((∑ i, x i) / (m : ℝ))",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 43,
+      "kind": "division_operator",
+      "declaration": "GeneralizedJSDLowerBound.it01Const",
+      "snippet": "((m : ℝ) - 1) * Real.log ((m : ℝ) / ((m : ℝ) - 1)) / Real.log 2",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 43,
+      "kind": "junk_value_api",
+      "declaration": "GeneralizedJSDLowerBound.it01Const",
+      "api": "Real.log",
+      "snippet": "((m : ℝ) - 1) * Real.log ((m : ℝ) / ((m : ℝ) - 1)) / Real.log 2",
+      "details": [
+        "Real.log"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 43,
+      "kind": "nat_truncating_sub",
+      "declaration": "GeneralizedJSDLowerBound.it01Const",
+      "snippet": "((m : ℝ) - 1) * Real.log ((m : ℝ) / ((m : ℝ) - 1)) / Real.log 2",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 66,
+      "kind": "division_operator",
+      "declaration": "GeneralizedJSDLowerBound.it01_coord_sharp_universal",
+      "snippet": "avgPairJSCoord m x = Real.log 2 / (m : ℝ)",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 66,
+      "kind": "junk_value_api",
+      "declaration": "GeneralizedJSDLowerBound.it01_coord_sharp_universal",
+      "api": "Real.log",
+      "snippet": "avgPairJSCoord m x = Real.log 2 / (m : ℝ)",
+      "details": [
+        "Real.log"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 18,
+      "kind": "junk_value_api",
+      "declaration": "GeneralizedJSDLowerBound.xlogx",
+      "api": "Real.log",
+      "snippet": "noncomputable def xlogx (u : ℝ) : ℝ := u * Real.log u",
+      "details": [
+        "Real.log"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    }
+  ],
+  "fidelity": {
+    "ok": true,
+    "file": "fidelity.json",
+    "schema_version": 2,
+    "strict": true,
+    "kernel_bound": true,
+    "total_claims": 4,
+    "exact_lean_claims": 4,
+    "lean_coverage_pct": 100.0,
+    "counts_by_fidelity": {
+      "exact": 4,
+      "weaker": 0,
+      "different": 0,
+      "unformalized": 0
+    },
+    "errors": []
+  },
+  "kernel_audit": {
+    "ok": true,
+    "theorem_types": {
+      "GeneralizedJSDLowerBound.xlogx": "Real → Real",
+      "GeneralizedJSDLowerBound.gjsCoord": "(m : Nat) → (Fin m → Real) → Real",
+      "GeneralizedJSDLowerBound.avgPairJSCoord": "(m : Nat) → (Fin m → Real) → Real",
+      "GeneralizedJSDLowerBound.gjsDist": "{m k : Nat} → (Fin m → Fin k → Real) → Real",
+      "GeneralizedJSDLowerBound.avgPairJSDist": "{m k : Nat} → (Fin m → Fin k → Real) → Real",
+      "GeneralizedJSDLowerBound.it01Const": "Nat → Real",
+      "GeneralizedJSDLowerBound.IsProbChannel": "{m k : Nat} → (Fin m → Fin k → Real) → Prop",
+      "GeneralizedJSDLowerBound.gjs_ge_const_mul_avg_pairwise_js": "∀ (m k : Nat),   instLENat.le 3 m →     ∀ (P : Fin m → Fin k → Real),       GeneralizedJSDLowerBound.IsProbChannel P →         Real.instLE.le (instHMul.hMul (GeneralizedJSDLowerBound.it01Const m) (GeneralizedJSDLowerBound.avgPairJSDist P))           (GeneralizedJSDLowerBound.gjsDist P)",
+      "GeneralizedJSDLowerBound.it01_m2_identity": "∀ (k : Nat) (P : Fin 2 → Fin k → Real),   Eq (GeneralizedJSDLowerBound.gjsDist P) (GeneralizedJSDLowerBound.avgPairJSDist P)",
+      "GeneralizedJSDLowerBound.it01_coord_sharp_universal": "∀ (m : Nat),   instLENat.le 3 m →     have x := fun i => ite (Eq i.val 0) 0 1;     And       (Eq (GeneralizedJSDLowerBound.gjsCoord m x)         (instHMul.hMul (GeneralizedJSDLowerBound.it01Const m) (GeneralizedJSDLowerBound.avgPairJSCoord m x)))       (Eq (GeneralizedJSDLowerBound.avgPairJSCoord m x) (instHDiv.hDiv (Real.log 2) m.cast))",
+      "GeneralizedJSDLowerBound.it01_dist_sharp_universal": "∀ (m : Nat),   instLENat.le 3 m →     ∀ (C : Real),       Real.instLT.lt (GeneralizedJSDLowerBound.it01Const m) C →         Exists fun P =>           And (GeneralizedJSDLowerBound.IsProbChannel P)             (Real.instLT.lt (GeneralizedJSDLowerBound.gjsDist P)               (instHMul.hMul C (GeneralizedJSDLowerBound.avgPairJSDist P)))",
+      "GeneralizedJSDLowerBound.coord_ineq_all": "∀ (m : Nat),   instLENat.le 2 m →     ∀ (x : Fin m → Real),       (∀ (i : Fin m), Real.instLE.le 0 (x i)) →         Real.instLE.le           (instHMul.hMul (GeneralizedJSDLowerBound.it01Const m) (GeneralizedJSDLowerBound.avgPairJSCoord m x))           (GeneralizedJSDLowerBound.gjsCoord m x)"
+    },
+    "verify_axiom_queries_count": 12,
+    "trusted_definition_surface": [],
+    "custom_definition_count": 0,
+    "spec_comparator_checked": 11,
+    "spec_comparator_theorems_checked": 4,
+    "spec_comparator_definitions_checked": 7,
+    "spec_mismatches": []
+  },
+  "kernel_fidelity": {
+    "ok": true,
+    "errors": [],
+    "spec_module": "Challenge",
+    "statements": {
+      "GeneralizedJSDLowerBound.gjs_ge_const_mul_avg_pairwise_js": "∀ (m k : ℕ), 3 ≤ m → ∀ (P : Fin m → Fin k → ℝ), GeneralizedJSDLowerBound.IsProbChannel P → GeneralizedJSDLowerBound.it01Const m * GeneralizedJSDLowerBound.avgPairJSDist P ≤ GeneralizedJSDLowerBound.gjsDist P",
+      "GeneralizedJSDLowerBound.it01_m2_identity": "∀ (k : ℕ) (P : Fin 2 → Fin k → ℝ), GeneralizedJSDLowerBound.gjsDist P = GeneralizedJSDLowerBound.avgPairJSDist P",
+      "GeneralizedJSDLowerBound.it01_coord_sharp_universal": "∀ (m : ℕ),\n  3 ≤ m →\n    have x := fun (i : Fin m) => if ↑i = 0 then 0 else 1;\n    GeneralizedJSDLowerBound.gjsCoord m x = GeneralizedJSDLowerBound.it01Const m * GeneralizedJSDLowerBound.avgPairJSCoord m x ∧ GeneralizedJSDLowerBound.avgPairJSCoord m x = Real.log 2 / ↑m",
+      "GeneralizedJSDLowerBound.it01_dist_sharp_universal": "∀ (m : ℕ), 3 ≤ m → ∀ (C : ℝ), GeneralizedJSDLowerBound.it01Const m < C → ∃ (P : Fin m → Fin 2 → ℝ), GeneralizedJSDLowerBound.IsProbChannel P ∧ GeneralizedJSDLowerBound.gjsDist P < C * GeneralizedJSDLowerBound.avgPairJSDist P"
+    },
+    "statement_sha256": {
+      "GeneralizedJSDLowerBound.gjs_ge_const_mul_avg_pairwise_js": "34eb876bcd28ad6d70eee10b2ce89b8bd01c9ef7c8ef002cbc62488283bcd232",
+      "GeneralizedJSDLowerBound.it01_m2_identity": "f837be1a9cd232ef59d5568b01c101c828b9997e20c0305c2f755934a9583fe1",
+      "GeneralizedJSDLowerBound.it01_coord_sharp_universal": "60da5f87ec53146f38fdf17844f9c3434079860b6b673fb59ab84ae78b580af6",
+      "GeneralizedJSDLowerBound.it01_dist_sharp_universal": "c592f25631c7af52255ca0c4951c7e9e74f678484aadd94e4f339d6eec4df1d5"
+    },
+    "binders": {
+      "GeneralizedJSDLowerBound.gjs_ge_const_mul_avg_pairwise_js": 5,
+      "GeneralizedJSDLowerBound.it01_m2_identity": 2,
+      "GeneralizedJSDLowerBound.it01_coord_sharp_universal": 2,
+      "GeneralizedJSDLowerBound.it01_dist_sharp_universal": 4
+    },
+    "witness_coverage": {
+      "GeneralizedJSDLowerBound.gjs_ge_const_mul_avg_pairwise_js": "required",
+      "GeneralizedJSDLowerBound.it01_m2_identity": "inapplicable",
+      "GeneralizedJSDLowerBound.it01_coord_sharp_universal": "required",
+      "GeneralizedJSDLowerBound.it01_dist_sharp_universal": "required"
+    },
+    "nonvacuity": {
+      "GeneralizedJSDLowerBound.gjs_ge_const_mul_avg_pairwise_js": "∃ (m : ℕ) (k : ℕ) (_ : 3 ≤ m) (P : Fin m → Fin k → ℝ) (_ : GeneralizedJSDLowerBound.IsProbChannel P), True",
+      "GeneralizedJSDLowerBound.it01_m2_identity": "∃ (k : ℕ) (P : Fin 2 → Fin k → ℝ), True",
+      "GeneralizedJSDLowerBound.it01_coord_sharp_universal": "∃ (m : ℕ) (_ : 3 ≤ m), True",
+      "GeneralizedJSDLowerBound.it01_dist_sharp_universal": "∃ (m : ℕ) (_ : 3 ≤ m) (C : ℝ) (_ : GeneralizedJSDLowerBound.it01Const m < C), True"
+    },
+    "witnesses": {
+      "GeneralizedJSDLowerBound.gjs_ge_const_mul_avg_pairwise_js": [
+        "GeneralizedJSDLowerBound.Sanity.gjs_ge_const_mul_avg_pairwise_js_nonvacuous"
+      ],
+      "GeneralizedJSDLowerBound.it01_coord_sharp_universal": [
+        "GeneralizedJSDLowerBound.Sanity.it01_coord_sharp_universal_nonvacuous"
+      ],
+      "GeneralizedJSDLowerBound.it01_dist_sharp_universal": [
+        "GeneralizedJSDLowerBound.Sanity.it01_dist_sharp_universal_nonvacuous"
+      ],
+      "GeneralizedJSDLowerBound.it01_m2_identity": []
+    },
+    "surface": [
+      "GeneralizedJSDLowerBound.gjsDist",
+      "GeneralizedJSDLowerBound.gjsCoord",
+      "GeneralizedJSDLowerBound.xlogx",
+      "GeneralizedJSDLowerBound.avgPairJSDist",
+      "GeneralizedJSDLowerBound.avgPairJSCoord",
+      "GeneralizedJSDLowerBound.it01Const",
+      "GeneralizedJSDLowerBound.IsProbChannel"
+    ],
+    "domain_model_surface": [
+      "GeneralizedJSDLowerBound.gjsDist",
+      "GeneralizedJSDLowerBound.gjsCoord",
+      "GeneralizedJSDLowerBound.xlogx",
+      "GeneralizedJSDLowerBound.avgPairJSDist",
+      "GeneralizedJSDLowerBound.avgPairJSCoord",
+      "GeneralizedJSDLowerBound.it01Const",
+      "GeneralizedJSDLowerBound.IsProbChannel"
+    ],
+    "footguns": [
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "GeneralizedJSDLowerBound.avgPairJSCoord",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "GeneralizedJSDLowerBound.gjsCoord",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "GeneralizedJSDLowerBound.it01Const",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "GeneralizedJSDLowerBound.it01Const",
+        "details": [
+          "Real.log"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "GeneralizedJSDLowerBound.it01_coord_sharp_universal",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "GeneralizedJSDLowerBound.it01_coord_sharp_universal",
+        "details": [
+          "Real.log"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "GeneralizedJSDLowerBound.xlogx",
+        "details": [
+          "Real.log"
+        ],
+        "source": "kernel"
+      }
+    ],
+    "orphan_instances": [],
+    "sanity_theorems": [
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GeneralizedJSDLowerBound.IsProbChannel",
+          "GeneralizedJSDLowerBound.Sanity.diagChannel2"
+        ],
+        "name": "GeneralizedJSDLowerBound.Sanity.isProbChannel_pos",
+        "statement": "GeneralizedJSDLowerBound.IsProbChannel GeneralizedJSDLowerBound.Sanity.diagChannel2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GeneralizedJSDLowerBound.it01Const"
+        ],
+        "name": "GeneralizedJSDLowerBound.Sanity.it01Const_pos",
+        "statement": "GeneralizedJSDLowerBound.it01Const 2 = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GeneralizedJSDLowerBound.it01Const"
+        ],
+        "name": "GeneralizedJSDLowerBound.Sanity.it01_dist_sharp_universal_nonvacuous",
+        "statement": "∃ (m : ℕ) (_ : 3 ≤ m) (C : ℝ) (_ : GeneralizedJSDLowerBound.it01Const m < C), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "GeneralizedJSDLowerBound.avgPairJSDist",
+          "GeneralizedJSDLowerBound.Sanity.diagChannel2"
+        ],
+        "name": "GeneralizedJSDLowerBound.Sanity.avgPairJSDist_neg",
+        "statement": "GeneralizedJSDLowerBound.avgPairJSDist GeneralizedJSDLowerBound.Sanity.diagChannel2 ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GeneralizedJSDLowerBound.avgPairJSCoord"
+        ],
+        "name": "GeneralizedJSDLowerBound.Sanity.avgPairJSCoord_pos",
+        "statement": "(GeneralizedJSDLowerBound.avgPairJSCoord 3 fun (i : Fin 3) => if ↑i = 0 then 0 else 1) = Real.log 2 / 3"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "GeneralizedJSDLowerBound.gjsCoord"
+        ],
+        "name": "GeneralizedJSDLowerBound.Sanity.gjsCoord_neg",
+        "statement": "(GeneralizedJSDLowerBound.gjsCoord 3 fun (i : Fin 3) => if ↑i = 0 then 0 else 1) ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "GeneralizedJSDLowerBound.avgPairJSCoord"
+        ],
+        "name": "GeneralizedJSDLowerBound.Sanity.avgPairJSCoord_neg",
+        "statement": "(GeneralizedJSDLowerBound.avgPairJSCoord 3 fun (i : Fin 3) => if ↑i = 0 then 0 else 1) ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "GeneralizedJSDLowerBound.gjsDist",
+          "GeneralizedJSDLowerBound.Sanity.diagChannel2"
+        ],
+        "name": "GeneralizedJSDLowerBound.Sanity.gjsDist_neg",
+        "statement": "GeneralizedJSDLowerBound.gjsDist GeneralizedJSDLowerBound.Sanity.diagChannel2 ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GeneralizedJSDLowerBound.IsProbChannel"
+        ],
+        "name": "GeneralizedJSDLowerBound.Sanity.gjs_ge_const_mul_avg_pairwise_js_nonvacuous",
+        "statement": "∃ (m : ℕ) (k : ℕ) (_ : 3 ≤ m) (P : Fin m → Fin k → ℝ) (_ : GeneralizedJSDLowerBound.IsProbChannel P), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "GeneralizedJSDLowerBound.xlogx"
+        ],
+        "name": "GeneralizedJSDLowerBound.Sanity.xlogx_neg",
+        "statement": "GeneralizedJSDLowerBound.xlogx 2 ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "GeneralizedJSDLowerBound.it01Const"
+        ],
+        "name": "GeneralizedJSDLowerBound.Sanity.it01Const_neg",
+        "statement": "GeneralizedJSDLowerBound.it01Const 2 ≠ 0"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "GeneralizedJSDLowerBound.Sanity.it01_coord_sharp_universal_nonvacuous",
+        "statement": "∃ (m : ℕ) (_ : 3 ≤ m), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GeneralizedJSDLowerBound.gjsCoord",
+          "GeneralizedJSDLowerBound.it01Const"
+        ],
+        "name": "GeneralizedJSDLowerBound.Sanity.gjsCoord_pos",
+        "statement": "(GeneralizedJSDLowerBound.gjsCoord 3 fun (i : Fin 3) => if ↑i = 0 then 0 else 1) = GeneralizedJSDLowerBound.it01Const 3 * (Real.log 2 / 3)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GeneralizedJSDLowerBound.avgPairJSDist",
+          "GeneralizedJSDLowerBound.Sanity.diagChannel2"
+        ],
+        "name": "GeneralizedJSDLowerBound.Sanity.avgPairJSDist_pos",
+        "statement": "GeneralizedJSDLowerBound.avgPairJSDist GeneralizedJSDLowerBound.Sanity.diagChannel2 = Real.log 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "GeneralizedJSDLowerBound.IsProbChannel"
+        ],
+        "name": "GeneralizedJSDLowerBound.Sanity.isProbChannel_neg",
+        "statement": "¬GeneralizedJSDLowerBound.IsProbChannel fun (x x_1 : Fin 2) => 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GeneralizedJSDLowerBound.gjsDist",
+          "GeneralizedJSDLowerBound.Sanity.diagChannel2"
+        ],
+        "name": "GeneralizedJSDLowerBound.Sanity.gjsDist_pos",
+        "statement": "GeneralizedJSDLowerBound.gjsDist GeneralizedJSDLowerBound.Sanity.diagChannel2 = Real.log 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "GeneralizedJSDLowerBound.Sanity.it01_m2_identity_nonvacuous",
+        "statement": "∃ (k : ℕ) (x : Fin 2 → Fin k → ℝ), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GeneralizedJSDLowerBound.xlogx"
+        ],
+        "name": "GeneralizedJSDLowerBound.Sanity.xlogx_pos",
+        "statement": "GeneralizedJSDLowerBound.xlogx 2 = 2 * Real.log 2"
+      }
+    ],
+    "definition_tests": {
+      "affirmative": [
+        "GeneralizedJSDLowerBound.Sanity.avgPairJSCoord_pos",
+        "GeneralizedJSDLowerBound.Sanity.avgPairJSDist_pos",
+        "GeneralizedJSDLowerBound.Sanity.gjsCoord_pos",
+        "GeneralizedJSDLowerBound.Sanity.gjsDist_pos",
+        "GeneralizedJSDLowerBound.Sanity.isProbChannel_pos",
+        "GeneralizedJSDLowerBound.Sanity.it01Const_pos",
+        "GeneralizedJSDLowerBound.Sanity.xlogx_pos"
+      ],
+      "negative": [
+        "GeneralizedJSDLowerBound.Sanity.avgPairJSCoord_neg",
+        "GeneralizedJSDLowerBound.Sanity.avgPairJSDist_neg",
+        "GeneralizedJSDLowerBound.Sanity.gjsCoord_neg",
+        "GeneralizedJSDLowerBound.Sanity.gjsDist_neg",
+        "GeneralizedJSDLowerBound.Sanity.isProbChannel_neg",
+        "GeneralizedJSDLowerBound.Sanity.it01Const_neg",
+        "GeneralizedJSDLowerBound.Sanity.xlogx_neg"
+      ]
+    }
+  },
+  "target": "GeneralizedJSDLowerBound",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "GeneralizedJSDLowerBound/Sanity.lean",
+  "source_files": 6,
+  "sources_sha256": "cc97578c12fd1205a8479b2309f041bbe67e95014844684d97786e5dbcf7f147",
+  "per_file_sha256": {
+    "GeneralizedJSDLowerBound.lean": "27be06b03590f028a2c795f50181b47b4acb70a7b8cb78a88cd3917157282b65",
+    "GeneralizedJSDLowerBound/Defs.lean": "2eb378b5e0c1af1a040041c85f9f00b8ba5eb86444a1abb3bcb7e658e6983f6a",
+    "GeneralizedJSDLowerBound/LeaveOneOut.lean": "b7c15b3219626d3a401693382739860038b5f65da0412304f134f68eb530583a",
+    "GeneralizedJSDLowerBound/Sanity.lean": "1287ed935d5d7bfede9934bee383d0731c257bc4ba1e7b29e6fafe3755bf6a72",
+    "GeneralizedJSDLowerBound/Sharpness.lean": "b05abe74808b25bb251ce02dc4a1b589df0c013d8f901980e3be41e685cb426f",
+    "GeneralizedJSDLowerBound/Verify.lean": "d286f774b7538ad49e13d61e49f016ef79d0efc081b18ae7cf60802a7d706f31"
+  },
+  "inputs_sha256": {
+    "GeneralizedJSDLowerBound/Verify.lean": "d286f774b7538ad49e13d61e49f016ef79d0efc081b18ae7cf60802a7d706f31",
+    "GeneralizedJSDLowerBound.lean": "27be06b03590f028a2c795f50181b47b4acb70a7b8cb78a88cd3917157282b65",
+    "GeneralizedJSDLowerBound/Defs.lean": "2eb378b5e0c1af1a040041c85f9f00b8ba5eb86444a1abb3bcb7e658e6983f6a",
+    "GeneralizedJSDLowerBound/LeaveOneOut.lean": "b7c15b3219626d3a401693382739860038b5f65da0412304f134f68eb530583a",
+    "GeneralizedJSDLowerBound/Sharpness.lean": "b05abe74808b25bb251ce02dc4a1b589df0c013d8f901980e3be41e685cb426f",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "82351d8bffc2dfffe0c4f57abb362aa643f149ad977cc96463db3ed60185a11f"
+  },
+  "per_file_code_signatures": {
+    "GeneralizedJSDLowerBound.lean": {
+      "code_sha256": "64ee6a96d1380a152e62d6023febe863dac054b0b99549f34653f928e323642f",
+      "code_lines": 4,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "GeneralizedJSDLowerBound/Defs.lean": {
+      "code_sha256": "4a7796b2332a32c40fe7c5de2f5a9c260039221be155ab3ec0644e34d014ab23",
+      "code_lines": 21,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "GeneralizedJSDLowerBound/LeaveOneOut.lean": {
+      "code_sha256": "b22dcd5091792441f6470e9d96c73bb4e1846e58eb053ad8266dabffbd93348b",
+      "code_lines": 787,
+      "doc_slots": [
+        [
+          19,
+          false,
+          "mod_doc"
+        ],
+        [
+          753,
+          false,
+          "decl_doc"
+        ],
+        [
+          782,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "GeneralizedJSDLowerBound/Sanity.lean": {
+      "code_sha256": "9b2f2951d96db7b0418248b53c2d5e21709bef0d55bf8f3de11a388e0f7817cd",
+      "code_lines": 79,
+      "doc_slots": [
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          65,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "GeneralizedJSDLowerBound/Sharpness.lean": {
+      "code_sha256": "b094326c546ccd050669f3e6d125816067f22707973e1eff7ae852d1ddf52313",
+      "code_lines": 364,
+      "doc_slots": [
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          40,
+          false,
+          "decl_doc"
+        ],
+        [
+          149,
+          false,
+          "decl_doc"
+        ],
+        [
+          170,
+          false,
+          "decl_doc"
+        ],
+        [
+          189,
+          false,
+          "decl_doc"
+        ],
+        [
+          208,
+          false,
+          "decl_doc"
+        ],
+        [
+          290,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "GeneralizedJSDLowerBound/Verify.lean": {
+      "code_sha256": "18d7ba72caf336fdc06b61794bc67a1311c872120badd630d8d9e4e589ecc4e2",
+      "code_lines": 14,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "82351d8bffc2dfffe0c4f57abb362aa643f149ad977cc96463db3ed60185a11f",
+    "lakefile.toml": "634cb7c74a291247b72746e80571e372a654ee737dafcea236371d55a7c1f642"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "GeneralizedJSDLowerBound.Sanity.isProbChannel_pos",
+      "GeneralizedJSDLowerBound.Sanity.it01Const_pos",
+      "GeneralizedJSDLowerBound.Sanity.it01_dist_sharp_universal_nonvacuous",
+      "GeneralizedJSDLowerBound.Sanity.avgPairJSDist_neg",
+      "GeneralizedJSDLowerBound.Sanity.avgPairJSCoord_pos",
+      "GeneralizedJSDLowerBound.Sanity.gjsCoord_neg",
+      "GeneralizedJSDLowerBound.Sanity.avgPairJSCoord_neg",
+      "GeneralizedJSDLowerBound.Sanity.gjsDist_neg",
+      "GeneralizedJSDLowerBound.Sanity.gjs_ge_const_mul_avg_pairwise_js_nonvacuous",
+      "GeneralizedJSDLowerBound.Sanity.xlogx_neg",
+      "GeneralizedJSDLowerBound.Sanity.it01Const_neg",
+      "GeneralizedJSDLowerBound.Sanity.it01_coord_sharp_universal_nonvacuous",
+      "GeneralizedJSDLowerBound.Sanity.gjsCoord_pos",
+      "GeneralizedJSDLowerBound.Sanity.avgPairJSDist_pos",
+      "GeneralizedJSDLowerBound.Sanity.isProbChannel_neg",
+      "GeneralizedJSDLowerBound.Sanity.gjsDist_pos",
+      "GeneralizedJSDLowerBound.Sanity.it01_m2_identity_nonvacuous",
+      "GeneralizedJSDLowerBound.Sanity.xlogx_pos"
+    ],
+    "nonvacuous_witnesses": 3,
+    "positive_tests": 7,
+    "negative_tests": 7,
+    "errors": []
+  },
+  "reader_copy_rewrites": {
+    "lake-manifest.json": {
+      "source_sha256": "f85cdb6dbca8afc505c0ee8580f0f6bca404909700ce37e47e59e63f42ed18bf",
+      "reader_sha256": "82351d8bffc2dfffe0c4f57abb362aa643f149ad977cc96463db3ed60185a11f",
+      "reason": "manifest-name-sync"
+    }
+  }
+}
