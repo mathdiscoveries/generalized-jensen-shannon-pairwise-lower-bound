@@ -17,7 +17,7 @@ namespace GeneralizedJSDLowerBound.Sanity
 
 open GeneralizedJSDLowerBound
 
-/-! ### Affirmative and negative definition tests (all 7 public definitions) -/
+/-! ### Affirmative and negative definition tests (seven specification definitions) -/
 
 theorem xlogx_pos : xlogx 2 = 2 * Real.log 2 := rfl
 

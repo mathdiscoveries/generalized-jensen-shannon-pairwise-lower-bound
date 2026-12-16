@@ -15,7 +15,7 @@ Lean 4 + Mathlib formalization packaged for the Palomar Registry.
 - `GeneralizedJSDLowerBound/Defs.lean`: Tactic-free public definitions matching `Challenge.lean` verbatim.
 - `GeneralizedJSDLowerBound/Sharpness.lean`: Pure-kernel proofs of the `m = 2` identity (`it01_m2_identity`), universal coordinate sharpness at `(0, 1, ..., 1)` (`it01_coord_sharp_universal`), and universal distribution-level sharpness on binary channels (`it01_dist_sharp_universal`).
 - `GeneralizedJSDLowerBound/LeaveOneOut.lean`: Pure-kernel leave-one-out induction proof of `coord_ineq_all` and the main theorem `gjs_ge_const_mul_avg_pairwise_js` (via leave-one-out pairwise averaging, 1-homogeneity separation, the half-convex-function principle on `[1, n + 1]`, an exact rational second-derivative single-sign-change identity on `(0, 1)`, and endpoint continuity closing the concave-then-convex split on `[0, 1]`).
-- `GeneralizedJSDLowerBound/Sanity.lean`: Affirmative and negative tests for all `7` public definitions (`14` tests) plus `4` hypothesis-satisfiability witnesses covering all `4` compared theorems (`18` public sanity theorems total).
+- `GeneralizedJSDLowerBound/Sanity.lean`: Affirmative and negative tests for the seven specification definitions (`14` tests) plus `4` hypothesis-satisfiability witnesses covering all `4` compared theorems (`18` public sanity theorems total).
 - `GeneralizedJSDLowerBound/Verify.lean`: `#print axioms` audit on the `12` explicitly queried declarations (`7` specification definitions, `4` compared theorems, and `coord_ineq_all`), verifying axioms for those declarations and every helper declaration referenced in their proof terms.
 
 ## Building Locally

@@ -7,9 +7,9 @@ module
 
 public import GeneralizedJSDLowerBound
 
-/-! ### Explicit axiom audit for all 12 core public declarations in `GeneralizedJSDLowerBound` -/
+/-! ### Explicit axiom audit for the 12 explicitly queried declarations in `GeneralizedJSDLowerBound` -/
 
--- 7 public definitions
+-- seven specification definitions
 #print axioms GeneralizedJSDLowerBound.xlogx
 #print axioms GeneralizedJSDLowerBound.gjsCoord
 #print axioms GeneralizedJSDLowerBound.avgPairJSCoord

@@ -11,26 +11,65 @@
       "summary": "standalone reader metadata export"
     },
     {
+      "path": "GeneralizedJSDLowerBound/Sanity.lean",
+      "source_sha256": "d06b2bf3988c070ba7910e14efb1dd73bae22394bf47056cbbeab83a751bbbd8",
+      "source_lines": 112,
+      "reader_sha256": "d06b2bf3988c070ba7910e14efb1dd73bae22394bf47056cbbeab83a751bbbd8",
+      "reader_lines": 112,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "1287ed935d5d7bfede9934bee383d0731c257bc4ba1e7b29e6fafe3755bf6a72",
+      "dossier_code_sha256": "9b2f2951d96db7b0418248b53c2d5e21709bef0d55bf8f3de11a388e0f7817cd",
+      "dossier_doc_slots": [
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          65,
+          false,
+          "mod_doc"
+        ]
+      ]
+    },
+    {
+      "path": "GeneralizedJSDLowerBound/Verify.lean",
+      "source_sha256": "8c4025e67524172bacff7555fe687f8c47ced79d54b4513e80d18064fda43853",
+      "source_lines": 28,
+      "reader_sha256": "8c4025e67524172bacff7555fe687f8c47ced79d54b4513e80d18064fda43853",
+      "reader_lines": 28,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "d286f774b7538ad49e13d61e49f016ef79d0efc081b18ae7cf60802a7d706f31",
+      "dossier_code_sha256": "18d7ba72caf336fdc06b61794bc67a1311c872120badd630d8d9e4e589ecc4e2",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ]
+    },
+    {
       "path": "GeneralizedJSDLowerBound/fidelity.json",
-      "source_sha256": "8d7b91b4ca98b5ccac849a0e41e790e016522843e96596c180404d0b3d7fc6b6",
-      "source_lines": 246,
-      "reader_sha256": "cc81cd4abadb1421d125d718c24afbd4b6787c47d90c5ab1198637df677be5cd",
-      "reader_lines": 201,
-      "summary": "standalone reader metadata export"
+      "source_sha256": "392b53c1252cff5744920bc5c1963f2816a7e13a3e4bb106248134b2b1949761",
+      "source_lines": 247,
+      "reader_sha256": "1f8d5805f140252579ff5a25bdcdc87f17132f8403e4b5e567e8ab875f89128e",
+      "reader_lines": 203,
+      "summary": "standalone reader metadata export; shipped source digests recomputed"
     },
     {
       "path": "GeneralizedJSDLowerBound/receipt.json",
-      "source_sha256": "a74d266c822d503c64651f6cc9f9965d9a877c9150078a54e6a0018a077d3cc0",
-      "source_lines": 933,
-      "reader_sha256": "a3c823502cae5e64a57f9571e1f6206ed8e8af7ca98444cde885d7db152e84d5",
-      "reader_lines": 824,
+      "source_sha256": "78610b46e3fa64f0300843516143c064d753dd5718886ded5c90b520c8050599",
+      "source_lines": 955,
+      "reader_sha256": "290dee607e2423e155e64c025ac29cefb0c1da68b30a154010b40373b55232db",
+      "reader_lines": 825,
       "summary": "standalone reader metadata export; shipped source digests recomputed"
     },
     {
       "path": "README.md",
-      "source_sha256": "61b07f5ff3c3c0f74e2f011d87389f1160a00d4c2cb01e73a47f9b054482c24d",
+      "source_sha256": "d50d3a29a0409160f8af32938a8ef50aec70d22cb5d9e508941f2f78b2087672",
       "source_lines": 45,
-      "reader_sha256": "7d8406f3e7268d3059d5f9a41ef466c5e309c633bc9f9dcc177eb99ecd5ac35f",
+      "reader_sha256": "22892568d0928d4c5965e68d019ca91ff4204688a0b8b23453d8cba055ebe09c",
       "reader_lines": 47,
       "summary": "reader checksum note added"
     },

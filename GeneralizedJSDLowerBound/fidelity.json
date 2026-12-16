@@ -2,9 +2,10 @@
   "schema_version": 2,
   "target": "GeneralizedJSDLowerBound",
   "spec_module": "Challenge",
-  "sources_sha256": "cc97578c12fd1205a8479b2309f041bbe67e95014844684d97786e5dbcf7f147",
+  "sources_sha256": "11a498ead6b73c02bf6f6733d2e693f493c320a60f8006bc24bc991c72a3b60e",
   "verdict": "PASS",
   "blocking_reds": 0,
+  "discipline": "info-coding",
   "scope": {
     "claims_total": 4,
     "claims_exact_in_lean": 4,
@@ -197,5 +198,6 @@
       "restriction_excerpts": [],
       "notes": "Entrywise nonnegativity and a unit sum for each row imply the upper bound one. Zeros and repeated rows are allowed. Empty output rows cannot sum to one when m > 0."
     }
-  ]
+  ],
+  "shipped_source_files": 6
 }
