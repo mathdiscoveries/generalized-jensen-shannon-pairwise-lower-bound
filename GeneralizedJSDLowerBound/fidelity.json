@@ -6,198 +6,205 @@
   "verdict": "PASS",
   "blocking_reds": 0,
   "discipline": "info-coding",
+  "open_problems": [],
+  "external_hypotheses": [],
   "scope": {
     "claims_total": 4,
     "claims_exact_in_lean": 4,
-    "claims_external_compute_scale": 0,
-    "lean_files": 8,
-    "sanity_public_theorems": 18,
-    "summary": "All four main claims are also the four abstract claims. All match the proved statements exactly. Seven definitions, four compared theorems and coord_ineq_all account for the twelve axiom queries. The sharp infimum follows from C01 and C04."
+    "summary": "All four compared ledger claims match their frozen types. The model uses finite alphabets and uniform weights. C02 extends algebraically to signed tables. C03 is coordinate equality and C04 asserts binary existence. Proof implementations, explicit construction and additional abstract commentary are outside this statement audit."
   },
-  "external_hypotheses": [],
   "claims": [
     {
       "claim_id": "C01",
+      "is_main": true,
+      "role": "main",
       "informal_statement": "For every integer $m \\ge 3$, every finite alphabet $\\mathrm{Fin}\\,k$, and every row-stochastic probability channel $P : \\mathrm{Fin}\\,m \\to \\mathrm{Fin}\\,k \\to \\mathbb{R}$ satisfying `IsProbChannel P`,\n  $$\\mathrm{it01Const}(m) \\cdot \\mathrm{avgPairJSDist}(P) \\le \\mathrm{gjsDist}(P),$$\n  i.e., $I_{\\mathrm{unif}}(P) \\ge (m - 1)\\log_2(m / (m - 1))\\,\\overline{\\mathrm{JS}}(P)$.",
       "lean_theorem": "GeneralizedJSDLowerBound.gjs_ge_const_mul_avg_pairwise_js",
       "lean_statement_sha256": "34eb876bcd28ad6d70eee10b2ce89b8bd01c9ef7c8ef002cbc62488283bcd232",
-      "witness_coverage": "required",
-      "nonvacuous_witness": "GeneralizedJSDLowerBound.Sanity.gjs_ge_const_mul_avg_pairwise_js_nonvacuous",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": true,
-      "role": "main"
+      "witness_coverage": "required",
+      "nonvacuous_witness": "GeneralizedJSDLowerBound.Sanity.gjs_ge_const_mul_avg_pairwise_js_nonvacuous"
     },
     {
       "claim_id": "C02",
+      "is_main": true,
+      "role": "main",
       "informal_statement": "For every finite alphabet $\\mathrm{Fin}\\,k$ and every function $P : \\mathrm{Fin}\\,2 \\to \\mathrm{Fin}\\,k \\to \\mathbb{R}$ (with no row-stochasticity hypothesis required), $\\mathrm{gjsDist}(P) = \\mathrm{avgPairJSDist}(P)$.",
       "lean_theorem": "GeneralizedJSDLowerBound.it01_m2_identity",
       "lean_statement_sha256": "f837be1a9cd232ef59d5568b01c101c828b9997e20c0305c2f755934a9583fe1",
-      "witness_coverage": "inapplicable",
-      "nonvacuous_witness": "",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": true,
-      "role": "main"
+      "witness_coverage": "inapplicable",
+      "nonvacuous_witness": ""
     },
     {
       "claim_id": "C03",
+      "is_main": true,
+      "role": "main",
       "informal_statement": "For every integer $m \\ge 3$, letting $x : \\mathrm{Fin}\\,m \\to \\mathbb{R}$ be the boundary vector $x_i = 0$ if $i = 0$ and $x_i = 1$ otherwise, both $\\mathrm{gjsCoord}(m, x) = \\mathrm{it01Const}(m) \\cdot \\mathrm{avgPairJSCoord}(m, x)$ and $\\mathrm{avgPairJSCoord}(m, x) = (\\ln 2) / m$ hold identically.",
       "lean_theorem": "GeneralizedJSDLowerBound.it01_coord_sharp_universal",
       "lean_statement_sha256": "60da5f87ec53146f38fdf17844f9c3434079860b6b673fb59ab84ae78b580af6",
-      "witness_coverage": "required",
-      "nonvacuous_witness": "GeneralizedJSDLowerBound.Sanity.it01_coord_sharp_universal_nonvacuous",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": true,
-      "role": "main"
+      "witness_coverage": "required",
+      "nonvacuous_witness": "GeneralizedJSDLowerBound.Sanity.it01_coord_sharp_universal_nonvacuous"
     },
     {
       "claim_id": "C04",
+      "is_main": true,
+      "role": "main",
       "informal_statement": "For every integer $m \\ge 3$ and every real constant $C > \\mathrm{it01Const}(m)$, there exists a binary probability channel $P : \\mathrm{Fin}\\,m \\to \\mathrm{Fin}\\,2 \\to \\mathbb{R}$ satisfying `IsProbChannel P` and $\\mathrm{gjsDist}(P) < C \\cdot \\mathrm{avgPairJSDist}(P)$ (showing $c_m$ cannot be replaced by any strictly larger constant for any $m \\ge 3$).",
       "lean_theorem": "GeneralizedJSDLowerBound.it01_dist_sharp_universal",
       "lean_statement_sha256": "c592f25631c7af52255ca0c4951c7e9e74f678484aadd94e4f339d6eec4df1d5",
-      "witness_coverage": "required",
-      "nonvacuous_witness": "GeneralizedJSDLowerBound.Sanity.it01_dist_sharp_universal_nonvacuous",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": true,
-      "role": "main"
+      "witness_coverage": "required",
+      "nonvacuous_witness": "GeneralizedJSDLowerBound.Sanity.it01_dist_sharp_universal_nonvacuous"
     }
   ],
   "footgun_signoffs": [
     {
-      "kind": "division_operator",
       "declaration": "GeneralizedJSDLowerBound.avgPairJSCoord",
-      "justification": "Both midpoint divisors are 2 in ℝ. The real outer divisor m(m−1) is positive for m ≥ 2, including C02. For m = 0 or 1 the totalized quotient is zero, outside the claimed pair averages.",
-      "blocking": false
+      "kind": "division_operator",
+      "status": "safe",
+      "blocking": false,
+      "justification": "Midpoints divide by real 2. The ordered sum divides by real m(m−1), positive for m = 2 or m ≥ 3. No compared theorem uses an empty pair average."
     },
     {
-      "kind": "nat_truncating_sub",
       "declaration": "GeneralizedJSDLowerBound.avgPairJSCoord",
-      "justification": "The typed equation has (↑m : ℝ) * ((↑m : ℝ) − 1). The summand also subtracts two reals. Neither subtraction truncates.",
-      "blocking": false
-    },
-    {
-      "kind": "division_operator",
-      "declaration": "GeneralizedJSDLowerBound.gjsCoord",
-      "justification": "Both means divide by (↑m : ℝ), positive for m = 2 and m ≥ 3. At m = 0 both quotients are zero by totalization, giving zero outside the claims.",
-      "blocking": false
-    },
-    {
       "kind": "nat_truncating_sub",
+      "status": "safe",
+      "blocking": false,
+      "justification": "The typed denominator casts m to ℝ before subtracting one. The gap also subtracts real kernel values. Neither subtraction truncates."
+    },
+    {
       "declaration": "GeneralizedJSDLowerBound.gjsCoord",
-      "justification": "The first mean and the kernel evaluated at the second mean both have type ℝ. Their difference is real subtraction, even on arbitrary signed inputs.",
-      "blocking": false
-    },
-    {
       "kind": "division_operator",
-      "declaration": "GeneralizedJSDLowerBound.it01Const",
-      "justification": "The inner denominator (↑m : ℝ) − 1 is positive for m ≥ 2 and vanishes only at m = 1. The outer denominator ln(2) is strictly positive. No compared bound uses m = 1.",
-      "blocking": false
+      "status": "safe",
+      "blocking": false,
+      "justification": "Both sums divide by the same real m. Every compared use has at least two rows, independent of k."
     },
     {
-      "kind": "junk_value_api",
-      "declaration": "GeneralizedJSDLowerBound.it01Const",
-      "justification": "For m ≥ 2 the two arguments m/(m−1) and 2 exceed one. At m = 0 or 1 the first argument is zero under real totalization and the constant is zero. Neither case enters sharpness or the bound.",
-      "blocking": false
-    },
-    {
+      "declaration": "GeneralizedJSDLowerBound.gjsCoord",
       "kind": "nat_truncating_sub",
+      "status": "safe",
+      "blocking": false,
+      "justification": "The difference is between real mean kernel value and real kernel of the mean. The signed column (−2,0) gives −ln 2, preserving the negative sign."
+    },
+    {
       "declaration": "GeneralizedJSDLowerBound.it01Const",
-      "justification": "Nat.cast : ℕ → ℝ precedes both occurrences of subtraction. At m = 0 each difference equals −1, which distinguishes this expression from a cast of natural subtraction.",
-      "blocking": false
-    },
-    {
       "kind": "division_operator",
-      "declaration": "GeneralizedJSDLowerBound.it01_coord_sharp_universal",
-      "justification": "The hypothesis 3 ≤ m makes (↑m : ℝ) positive in ln(2)/m. It also ensures positive m(m−1) and m−1 in the expanded definitions. The other divisors are 2 and ln(2).",
-      "blocking": false
+      "status": "safe",
+      "blocking": false,
+      "justification": "The real denominators are m−1 and ln 2. Both are strictly positive for m ≥ 3 and for the sanity check at m = 2."
     },
     {
+      "declaration": "GeneralizedJSDLowerBound.it01Const",
       "kind": "junk_value_api",
-      "declaration": "GeneralizedJSDLowerBound.it01_coord_sharp_universal",
-      "justification": "The explicit log is ln(2). The vector uses zero and one. The (0,0) midpoint is zero and mixed midpoints are 1/2. Every zero argument lies under xlogx, where multiplication by zero gives the continuous value.",
-      "blocking": false
+      "status": "safe",
+      "blocking": false,
+      "justification": "Both log arguments, m/(m−1) and 2, exceed one for m ≥ 2. The extension at m = 0,1 cannot affect the claimed constant."
     },
     {
+      "declaration": "GeneralizedJSDLowerBound.it01Const",
+      "kind": "nat_truncating_sub",
+      "status": "safe",
+      "blocking": false,
+      "justification": "The typed expression subtracts one in ℝ after casting m in the prefactor and denominator. Even at m = 0 that difference is −1."
+    },
+    {
+      "declaration": "GeneralizedJSDLowerBound.it01_coord_sharp_universal",
+      "kind": "division_operator",
+      "status": "safe",
+      "blocking": false,
+      "justification": "The right side divides ln 2 by the real cast of m ≥ 3. The natural index comparison only selects the boundary entry."
+    },
+    {
+      "declaration": "GeneralizedJSDLowerBound.it01_coord_sharp_universal",
       "kind": "junk_value_api",
+      "status": "safe",
+      "blocking": false,
+      "justification": "The displayed Real.log has argument 2. The zero in the column enters φ with the specified zero contribution. Its mean is (m−1)/m > 0."
+    },
+    {
       "declaration": "GeneralizedJSDLowerBound.xlogx",
-      "justification": "For u > 0 the kernel uses the natural logarithm. At zero its product is zero. Channels and the C03 vector exclude negative inputs. C02 permits u < 0, where Real.log u = ln|u|, and the identity holds for any kernel.",
-      "blocking": false
+      "kind": "junk_value_api",
+      "status": "safe",
+      "blocking": false,
+      "justification": "At zero the product is exactly the limiting value 0. Negative inputs use u ln|u| only for the unrestricted algebraic identity. Probability rows and the boundary vector are nonnegative."
     }
   ],
   "domain_model_checks": [
     {
-      "decl": "GeneralizedJSDLowerBound.gjsDist",
-      "discipline": "pure-math",
-      "canonical_reference": "The informal claim ledger, Definitions, item 4. Uniform input mutual information H(mean row) − mean row entropy.",
+      "decl": "GeneralizedJSDLowerBound.IsProbChannel",
+      "discipline": "info-coding",
+      "canonical_reference": "Finite stochastic kernel with probability rows on Fin k (the informal claim ledger § Definitions 7).",
       "fidelity": "exact",
       "restrictions": [],
       "stated_in": [],
       "restriction_excerpts": [],
-      "notes": "Summing over Fin k gives the stated entropy difference in nats on channels. A zero column contributes zero. There is no extra normalization by ln m."
-    },
-    {
-      "decl": "GeneralizedJSDLowerBound.gjsCoord",
-      "discipline": "pure-math",
-      "canonical_reference": "The informal claim ledger, Definitions, item 2. Uniform Jensen gap of φ for a single output column.",
-      "fidelity": "exact",
-      "restrictions": [],
-      "stated_in": [],
-      "restriction_excerpts": [],
-      "notes": "Both averages use the same real weight 1/m. Subtracting φ of the mean from the mean of φ gives the stated sign."
-    },
-    {
-      "decl": "GeneralizedJSDLowerBound.xlogx",
-      "discipline": "pure-math",
-      "canonical_reference": "The informal claim ledger, Definitions, item 1. Entropy kernel φ(u) = u ln u with φ(0) = 0.",
-      "fidelity": "exact",
-      "restrictions": [],
-      "stated_in": [],
-      "restriction_excerpts": [],
-      "notes": "This is the continuous extension on the nonnegative half-line. The total real function also supports the unrestricted algebraic identity in C02."
-    },
-    {
-      "decl": "GeneralizedJSDLowerBound.avgPairJSDist",
-      "discipline": "pure-math",
-      "canonical_reference": "The informal claim ledger, Definitions, item 5. Mean binary Jensen–Shannon divergence of the row pairs.",
-      "fidelity": "exact",
-      "restrictions": [],
-      "stated_in": [],
-      "restriction_excerpts": [],
-      "notes": "Interchanging the finite sums groups all output coordinates for each pair. The result uses equal mixture weights within each pair and equal weights across pairs."
+      "notes": "Entrywise nonnegativity and row sums of one suffice. Entries can be zero and columns need not be normalized. For m = 0 the predicate holds vacuously. For m positive and k = 0 it is impossible."
     },
     {
       "decl": "GeneralizedJSDLowerBound.avgPairJSCoord",
-      "discipline": "pure-math",
-      "canonical_reference": "The informal claim ledger, Definitions, item 3. Mean midpoint Jensen gap over distinct unordered pairs.",
+      "discipline": "info-coding",
+      "canonical_reference": "Mean midpoint Jensen gap over distinct unordered row indices (the informal claim ledger § Definitions 3).",
       "fidelity": "exact",
       "restrictions": [],
       "stated_in": [],
       "restriction_excerpts": [],
-      "notes": "The diagonal is zero for every real input. Symmetry doubles each unordered contribution and m(m−1) is twice the unordered pair count for m ≥ 2."
+      "notes": "For m ≥ 2 symmetry counts each unordered pair twice and the diagonal vanishes. The real divisor m(m−1) precisely compensates. At m = 0,1 the totalized value is zero and there are no pairs."
+    },
+    {
+      "decl": "GeneralizedJSDLowerBound.avgPairJSDist",
+      "discipline": "info-coding",
+      "canonical_reference": "Arithmetic mean of the two-row equal-weight Jensen–Shannon divergences (the informal claim ledger § Definitions 5).",
+      "fidelity": "exact",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "notes": "Interchanging finite sums gives one JS value per unordered pair for m ≥ 2, with no extra alphabet factor. Repeated distributions retain their index multiplicity. Under a base change b > 1 both divergences scale by 1/ln b."
+    },
+    {
+      "decl": "GeneralizedJSDLowerBound.gjsCoord",
+      "discipline": "info-coding",
+      "canonical_reference": "Uniform Jensen gap of the entropy integrand for one output (the informal claim ledger § Definitions 2).",
+      "fidelity": "exact",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "notes": "The mean of φ minus φ of the mean uses equal weights 1/m. A column need not sum to one. At m = 1 cancellation gives zero and at m = 0 division is totalized to zero."
+    },
+    {
+      "decl": "GeneralizedJSDLowerBound.gjsDist",
+      "discipline": "info-coding",
+      "canonical_reference": "Uniform-input mutual information H(mean row) − mean H(row), generalized Jensen–Shannon divergence (the informal claim ledger § Definitions 4).",
+      "fidelity": "exact",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "notes": "Every output column contributes once. For channels with m positive this is the entropy gap in nats, including columns of zero mass. Fin k labels any finite alphabet up to bijection. Raw signed tables retain only the algebraic formula."
     },
     {
       "decl": "GeneralizedJSDLowerBound.it01Const",
-      "discipline": "pure-math",
-      "canonical_reference": "The informal claim ledger, Definitions, item 6. Dimension factor (m−1) log₂(m/(m−1)).",
+      "discipline": "info-coding",
+      "canonical_reference": "Dimension coefficient c_m = (m−1) log₂(m/(m−1)) (the informal claim ledger § Definitions 6).",
       "fidelity": "exact",
       "restrictions": [],
       "stated_in": [],
       "restriction_excerpts": [],
-      "notes": "The ratio of natural logarithms implements the base-two factor. A shared log base b > 1 rescales both divergences by 1/ln b and preserves the ratio where defined."
+      "notes": "The quotient of natural logarithms gives precisely base two. For m ≥ 2 the argument exceeds one. At m = 0,1 the totalized expression is zero, outside the sharpness claims."
     },
     {
-      "decl": "GeneralizedJSDLowerBound.IsProbChannel",
-      "discipline": "pure-math",
-      "canonical_reference": "The informal claim ledger, Definitions, item 7. Finite row-stochastic real matrix.",
+      "decl": "GeneralizedJSDLowerBound.xlogx",
+      "discipline": "info-coding",
+      "canonical_reference": "Entropy integrand φ(u) = u ln u, continuously extended at zero (the informal claim ledger § Definitions 1).",
       "fidelity": "exact",
       "restrictions": [],
       "stated_in": [],
       "restriction_excerpts": [],
-      "notes": "Entrywise nonnegativity and a unit sum for each row imply the upper bound one. Zeros and repeated rows are allowed. Empty output rows cannot sum to one when m > 0."
+      "notes": "Zero mass contributes 0 × Real.log 0 = 0. For u < 0 Lean gives u ln|u|. This signed extension is relevant to C02 as algebra only."
     }
-  ],
-  "shipped_source_files": 6
+  ]
 }

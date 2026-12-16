@@ -1,7 +1,8 @@
 {
   "status": "PASS",
   "verify_file": "GeneralizedJSDLowerBound/Verify.lean",
-  "print_axioms_statements": 12,
+  "declarations_verified": 12,
+  "axioms_stdout_sha256": "47117745bc3c7dc21dfce64183f7ed5d74996e0fa03b4c1033a33a11ca5d510b",
   "kernel_bound": true,
   "spec_footguns": [
     {
@@ -160,223 +161,6 @@
     },
     "errors": []
   },
-  "target": "GeneralizedJSDLowerBound",
-  "spec_file": "Challenge.lean",
-  "sanity_file": "GeneralizedJSDLowerBound/Sanity.lean",
-  "source_files": 6,
-  "sources_sha256": "11a498ead6b73c02bf6f6733d2e693f493c320a60f8006bc24bc991c72a3b60e",
-  "per_file_sha256": {
-    "GeneralizedJSDLowerBound.lean": "27be06b03590f028a2c795f50181b47b4acb70a7b8cb78a88cd3917157282b65",
-    "GeneralizedJSDLowerBound/Defs.lean": "2eb378b5e0c1af1a040041c85f9f00b8ba5eb86444a1abb3bcb7e658e6983f6a",
-    "GeneralizedJSDLowerBound/LeaveOneOut.lean": "b7c15b3219626d3a401693382739860038b5f65da0412304f134f68eb530583a",
-    "GeneralizedJSDLowerBound/Sanity.lean": "d06b2bf3988c070ba7910e14efb1dd73bae22394bf47056cbbeab83a751bbbd8",
-    "GeneralizedJSDLowerBound/Sharpness.lean": "b05abe74808b25bb251ce02dc4a1b589df0c013d8f901980e3be41e685cb426f",
-    "GeneralizedJSDLowerBound/Verify.lean": "8c4025e67524172bacff7555fe687f8c47ced79d54b4513e80d18064fda43853"
-  },
-  "inputs_sha256": {
-    "GeneralizedJSDLowerBound/Verify.lean": "8c4025e67524172bacff7555fe687f8c47ced79d54b4513e80d18064fda43853",
-    "GeneralizedJSDLowerBound.lean": "27be06b03590f028a2c795f50181b47b4acb70a7b8cb78a88cd3917157282b65",
-    "GeneralizedJSDLowerBound/Defs.lean": "2eb378b5e0c1af1a040041c85f9f00b8ba5eb86444a1abb3bcb7e658e6983f6a",
-    "GeneralizedJSDLowerBound/LeaveOneOut.lean": "b7c15b3219626d3a401693382739860038b5f65da0412304f134f68eb530583a",
-    "GeneralizedJSDLowerBound/Sharpness.lean": "b05abe74808b25bb251ce02dc4a1b589df0c013d8f901980e3be41e685cb426f",
-    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
-    "lake-manifest.json": "82351d8bffc2dfffe0c4f57abb362aa643f149ad977cc96463db3ed60185a11f"
-  },
-  "per_file_code_signatures": {
-    "GeneralizedJSDLowerBound.lean": {
-      "code_sha256": "64ee6a96d1380a152e62d6023febe863dac054b0b99549f34653f928e323642f",
-      "code_lines": 4,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "GeneralizedJSDLowerBound/Defs.lean": {
-      "code_sha256": "4a7796b2332a32c40fe7c5de2f5a9c260039221be155ab3ec0644e34d014ab23",
-      "code_lines": 21,
-      "doc_slots": [
-        [
-          6,
-          false,
-          "decl_doc"
-        ],
-        [
-          7,
-          false,
-          "decl_doc"
-        ],
-        [
-          9,
-          false,
-          "decl_doc"
-        ],
-        [
-          12,
-          false,
-          "decl_doc"
-        ],
-        [
-          14,
-          false,
-          "decl_doc"
-        ],
-        [
-          16,
-          false,
-          "decl_doc"
-        ],
-        [
-          18,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "GeneralizedJSDLowerBound/LeaveOneOut.lean": {
-      "code_sha256": "b22dcd5091792441f6470e9d96c73bb4e1846e58eb053ad8266dabffbd93348b",
-      "code_lines": 787,
-      "doc_slots": [
-        [
-          19,
-          false,
-          "mod_doc"
-        ],
-        [
-          753,
-          false,
-          "decl_doc"
-        ],
-        [
-          782,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "GeneralizedJSDLowerBound/Sanity.lean": {
-      "code_sha256": "9b2f2951d96db7b0418248b53c2d5e21709bef0d55bf8f3de11a388e0f7817cd",
-      "code_lines": 79,
-      "doc_slots": [
-        [
-          9,
-          false,
-          "mod_doc"
-        ],
-        [
-          65,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "GeneralizedJSDLowerBound/Sharpness.lean": {
-      "code_sha256": "b094326c546ccd050669f3e6d125816067f22707973e1eff7ae852d1ddf52313",
-      "code_lines": 364,
-      "doc_slots": [
-        [
-          10,
-          false,
-          "decl_doc"
-        ],
-        [
-          40,
-          false,
-          "decl_doc"
-        ],
-        [
-          149,
-          false,
-          "decl_doc"
-        ],
-        [
-          170,
-          false,
-          "decl_doc"
-        ],
-        [
-          189,
-          false,
-          "decl_doc"
-        ],
-        [
-          208,
-          false,
-          "decl_doc"
-        ],
-        [
-          290,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "GeneralizedJSDLowerBound/Verify.lean": {
-      "code_sha256": "18d7ba72caf336fdc06b61794bc67a1311c872120badd630d8d9e4e589ecc4e2",
-      "code_lines": 14,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    }
-  },
-  "config_sha256": {
-    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
-    "lake-manifest.json": "82351d8bffc2dfffe0c4f57abb362aa643f149ad977cc96463db3ed60185a11f",
-    "lakefile.toml": "634cb7c74a291247b72746e80571e372a654ee737dafcea236371d55a7c1f642"
-  },
-  "allow_native_decide": false,
-  "audit": {
-    "ok": true
-  },
-  "sanity": {
-    "ok": true,
-    "file": "Sanity.lean",
-    "spec_file": "Challenge.lean",
-    "theorems": [
-      "GeneralizedJSDLowerBound.Sanity.isProbChannel_pos",
-      "GeneralizedJSDLowerBound.Sanity.it01Const_pos",
-      "GeneralizedJSDLowerBound.Sanity.it01_dist_sharp_universal_nonvacuous",
-      "GeneralizedJSDLowerBound.Sanity.avgPairJSDist_neg",
-      "GeneralizedJSDLowerBound.Sanity.avgPairJSCoord_pos",
-      "GeneralizedJSDLowerBound.Sanity.gjsCoord_neg",
-      "GeneralizedJSDLowerBound.Sanity.avgPairJSCoord_neg",
-      "GeneralizedJSDLowerBound.Sanity.gjsDist_neg",
-      "GeneralizedJSDLowerBound.Sanity.gjs_ge_const_mul_avg_pairwise_js_nonvacuous",
-      "GeneralizedJSDLowerBound.Sanity.xlogx_neg",
-      "GeneralizedJSDLowerBound.Sanity.it01Const_neg",
-      "GeneralizedJSDLowerBound.Sanity.it01_coord_sharp_universal_nonvacuous",
-      "GeneralizedJSDLowerBound.Sanity.gjsCoord_pos",
-      "GeneralizedJSDLowerBound.Sanity.avgPairJSDist_pos",
-      "GeneralizedJSDLowerBound.Sanity.isProbChannel_neg",
-      "GeneralizedJSDLowerBound.Sanity.gjsDist_pos",
-      "GeneralizedJSDLowerBound.Sanity.it01_m2_identity_nonvacuous",
-      "GeneralizedJSDLowerBound.Sanity.xlogx_pos"
-    ],
-    "nonvacuous_witnesses": 3,
-    "positive_tests": 7,
-    "negative_tests": 7,
-    "errors": []
-  },
-  "declarations_verified": 12,
-  "axioms_stdout_sha256": "47117745bc3c7dc21dfce64183f7ed5d74996e0fa03b4c1033a33a11ca5d510b",
   "kernel_audit": {
     "ok": true,
     "theorem_types": {
@@ -814,6 +598,221 @@
         "GeneralizedJSDLowerBound.Sanity.xlogx_neg"
       ]
     }
+  },
+  "target": "GeneralizedJSDLowerBound",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "GeneralizedJSDLowerBound/Sanity.lean",
+  "source_files": 6,
+  "sources_sha256": "11a498ead6b73c02bf6f6733d2e693f493c320a60f8006bc24bc991c72a3b60e",
+  "per_file_sha256": {
+    "GeneralizedJSDLowerBound.lean": "27be06b03590f028a2c795f50181b47b4acb70a7b8cb78a88cd3917157282b65",
+    "GeneralizedJSDLowerBound/Defs.lean": "2eb378b5e0c1af1a040041c85f9f00b8ba5eb86444a1abb3bcb7e658e6983f6a",
+    "GeneralizedJSDLowerBound/LeaveOneOut.lean": "b7c15b3219626d3a401693382739860038b5f65da0412304f134f68eb530583a",
+    "GeneralizedJSDLowerBound/Sanity.lean": "d06b2bf3988c070ba7910e14efb1dd73bae22394bf47056cbbeab83a751bbbd8",
+    "GeneralizedJSDLowerBound/Sharpness.lean": "b05abe74808b25bb251ce02dc4a1b589df0c013d8f901980e3be41e685cb426f",
+    "GeneralizedJSDLowerBound/Verify.lean": "8c4025e67524172bacff7555fe687f8c47ced79d54b4513e80d18064fda43853"
+  },
+  "inputs_sha256": {
+    "GeneralizedJSDLowerBound/Verify.lean": "8c4025e67524172bacff7555fe687f8c47ced79d54b4513e80d18064fda43853",
+    "GeneralizedJSDLowerBound.lean": "27be06b03590f028a2c795f50181b47b4acb70a7b8cb78a88cd3917157282b65",
+    "GeneralizedJSDLowerBound/Defs.lean": "2eb378b5e0c1af1a040041c85f9f00b8ba5eb86444a1abb3bcb7e658e6983f6a",
+    "GeneralizedJSDLowerBound/LeaveOneOut.lean": "b7c15b3219626d3a401693382739860038b5f65da0412304f134f68eb530583a",
+    "GeneralizedJSDLowerBound/Sharpness.lean": "b05abe74808b25bb251ce02dc4a1b589df0c013d8f901980e3be41e685cb426f",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "82351d8bffc2dfffe0c4f57abb362aa643f149ad977cc96463db3ed60185a11f"
+  },
+  "per_file_code_signatures": {
+    "GeneralizedJSDLowerBound.lean": {
+      "code_sha256": "64ee6a96d1380a152e62d6023febe863dac054b0b99549f34653f928e323642f",
+      "code_lines": 4,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "GeneralizedJSDLowerBound/Defs.lean": {
+      "code_sha256": "4a7796b2332a32c40fe7c5de2f5a9c260039221be155ab3ec0644e34d014ab23",
+      "code_lines": 21,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "GeneralizedJSDLowerBound/LeaveOneOut.lean": {
+      "code_sha256": "b22dcd5091792441f6470e9d96c73bb4e1846e58eb053ad8266dabffbd93348b",
+      "code_lines": 787,
+      "doc_slots": [
+        [
+          19,
+          false,
+          "mod_doc"
+        ],
+        [
+          753,
+          false,
+          "decl_doc"
+        ],
+        [
+          782,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "GeneralizedJSDLowerBound/Sanity.lean": {
+      "code_sha256": "9b2f2951d96db7b0418248b53c2d5e21709bef0d55bf8f3de11a388e0f7817cd",
+      "code_lines": 79,
+      "doc_slots": [
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          65,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "GeneralizedJSDLowerBound/Sharpness.lean": {
+      "code_sha256": "b094326c546ccd050669f3e6d125816067f22707973e1eff7ae852d1ddf52313",
+      "code_lines": 364,
+      "doc_slots": [
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          40,
+          false,
+          "decl_doc"
+        ],
+        [
+          149,
+          false,
+          "decl_doc"
+        ],
+        [
+          170,
+          false,
+          "decl_doc"
+        ],
+        [
+          189,
+          false,
+          "decl_doc"
+        ],
+        [
+          208,
+          false,
+          "decl_doc"
+        ],
+        [
+          290,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "GeneralizedJSDLowerBound/Verify.lean": {
+      "code_sha256": "18d7ba72caf336fdc06b61794bc67a1311c872120badd630d8d9e4e589ecc4e2",
+      "code_lines": 14,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "82351d8bffc2dfffe0c4f57abb362aa643f149ad977cc96463db3ed60185a11f",
+    "lakefile.toml": "634cb7c74a291247b72746e80571e372a654ee737dafcea236371d55a7c1f642"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "GeneralizedJSDLowerBound.Sanity.isProbChannel_pos",
+      "GeneralizedJSDLowerBound.Sanity.it01Const_pos",
+      "GeneralizedJSDLowerBound.Sanity.it01_dist_sharp_universal_nonvacuous",
+      "GeneralizedJSDLowerBound.Sanity.avgPairJSDist_neg",
+      "GeneralizedJSDLowerBound.Sanity.avgPairJSCoord_pos",
+      "GeneralizedJSDLowerBound.Sanity.gjsCoord_neg",
+      "GeneralizedJSDLowerBound.Sanity.avgPairJSCoord_neg",
+      "GeneralizedJSDLowerBound.Sanity.gjsDist_neg",
+      "GeneralizedJSDLowerBound.Sanity.gjs_ge_const_mul_avg_pairwise_js_nonvacuous",
+      "GeneralizedJSDLowerBound.Sanity.xlogx_neg",
+      "GeneralizedJSDLowerBound.Sanity.it01Const_neg",
+      "GeneralizedJSDLowerBound.Sanity.it01_coord_sharp_universal_nonvacuous",
+      "GeneralizedJSDLowerBound.Sanity.gjsCoord_pos",
+      "GeneralizedJSDLowerBound.Sanity.avgPairJSDist_pos",
+      "GeneralizedJSDLowerBound.Sanity.isProbChannel_neg",
+      "GeneralizedJSDLowerBound.Sanity.gjsDist_pos",
+      "GeneralizedJSDLowerBound.Sanity.it01_m2_identity_nonvacuous",
+      "GeneralizedJSDLowerBound.Sanity.xlogx_pos"
+    ],
+    "nonvacuous_witnesses": 3,
+    "positive_tests": 7,
+    "negative_tests": 7,
+    "errors": []
   },
   "reader_copy_rewrites": {
     "lake-manifest.json": {
