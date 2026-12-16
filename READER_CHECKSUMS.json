@@ -6,8 +6,8 @@
       "path": "CITATION.cff",
       "source_sha256": "0df32d95cf2f0a1193d13d0e672c4a2d635c8c6c5f88358f6be91b89bb775266",
       "source_lines": 11,
-      "reader_sha256": "f8f54c17998e92ad2331a8b3ce511398f7e62b03a3a23e3e0989812f9acb5a8f",
-      "reader_lines": 10,
+      "reader_sha256": "a3e1004a3f1769d12553829cd1d61276664ac086df57e70d042e48f4212d220d",
+      "reader_lines": 11,
       "summary": "standalone reader metadata export"
     },
     {
