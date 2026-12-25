@@ -1,0 +1,1063 @@
+{
+  "checks": [
+    {
+      "detail": "",
+      "name": "c2_exact_one",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ordering_m3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ordering_m4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ordering_m5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ordering_m8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ordering_m10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ordering_m16",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ordering_m40",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ordering_m100",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "coord_sharpness_exact",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "bin_m3_above_cm_e1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "near_one_quad_ub_e1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "bin_m3_above_cm_e2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "near_one_quad_ub_e2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "bin_m3_above_cm_e3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "near_one_quad_ub_e3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "bin_m3_above_cm_e4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "near_one_quad_ub_e4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "bin_m3_slope_matches",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "bin_slope_pos_m3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "bin_slope_pos_m4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "bin_slope_pos_m5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "bin_slope_pos_m6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "bin_slope_pos_m7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "bin_slope_pos_m8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "bin_slope_pos_m9",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "bin_slope_pos_m10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "bin_slope_pos_m11",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "bin_slope_pos_m12",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "bin_slope_pos_m13",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "bin_slope_pos_m14",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "bin_slope_pos_m15",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "bin_slope_pos_m16",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "bin_slope_pos_m17",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "bin_slope_pos_m18",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "bin_slope_pos_m19",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "bin_slope_pos_m20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "bin_slope_pos_m21",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "bin_slope_pos_m22",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "bin_slope_pos_m23",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "bin_slope_pos_m24",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "bin_slope_pos_m25",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "bin_slope_pos_m26",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "bin_slope_pos_m27",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "bin_slope_pos_m28",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "bin_slope_pos_m29",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "bin_slope_pos_m30",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "bin_slope_pos_m31",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "bin_slope_pos_m32",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "bin_slope_pos_m33",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "bin_slope_pos_m34",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "bin_slope_pos_m35",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "bin_slope_pos_m36",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "bin_slope_pos_m37",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "bin_slope_pos_m38",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "bin_slope_pos_m39",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "bin_slope_pos_m40",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "offdiag_avg_m3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "offdiag_equality_m3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "offdiag_avg_m4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "offdiag_equality_m4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "offdiag_avg_m5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "offdiag_equality_m5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "offdiag_avg_m6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "offdiag_equality_m6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "offdiag_avg_m7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "offdiag_equality_m7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "offdiag_avg_m8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "offdiag_equality_m8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lean_witness_beats_C_m3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lean_witness_beats_C_m5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "neg_control_quad_fails_m3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "neg_control_quad_fails_m4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "neg_control_quad_fails_m5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "neg_control_quad_fails_m8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "neg_control_c3_plus_1e3_fails",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "loo_mono_n2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "loo_curv_n2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "loo_tstar_in_unit_n2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "loo_g_endpoints_n2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "loo_g_grid_nonneg_n2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "loo_mono_n3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "loo_curv_n3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "loo_tstar_in_unit_n3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "loo_g_endpoints_n3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "loo_g_grid_nonneg_n3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "loo_mono_n4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "loo_curv_n4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "loo_tstar_in_unit_n4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "loo_g_endpoints_n4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "loo_g_grid_nonneg_n4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "loo_mono_n5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "loo_curv_n5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "loo_tstar_in_unit_n5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "loo_g_endpoints_n5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "loo_g_grid_nonneg_n5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "loo_mono_n10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "loo_curv_n10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "loo_tstar_in_unit_n10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "loo_g_endpoints_n10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "loo_g_grid_nonneg_n10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "loo_mono_n50",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "loo_curv_n50",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "loo_tstar_in_unit_n50",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "loo_g_endpoints_n50",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "loo_g_grid_nonneg_n50",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "stress_min_ge_cm_m3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "stress_max_le_log2m_m3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "stress_min_ge_cm_m4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "stress_max_le_log2m_m4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "stress_min_ge_cm_m5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "stress_max_le_log2m_m5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "stress_min_ge_cm_m8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "stress_max_le_log2m_m8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "stress_min_ge_cm_m16",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "stress_max_le_log2m_m16",
+      "ok": true
+    }
+  ],
+  "input_params": [
+    {
+      "key": "stress_per_m",
+      "note": "input_param: seeded random coordinate vectors checked per dimension m",
+      "raw": "2000"
+    }
+  ],
+  "schema": "paper-numbers-v1",
+  "tables": {},
+  "values": {
+    "bin_m3_gap_e1": {
+      "auxiliary": false,
+      "key": "bin_m3_gap_e1",
+      "note": "Excess ratio - c_3 at m = 3, eps = 0.1",
+      "ratio": null,
+      "raw": "0.006268",
+      "tex": "0.006268",
+      "word": null
+    },
+    "bin_m3_gap_e2": {
+      "auxiliary": false,
+      "key": "bin_m3_gap_e2",
+      "note": "Excess ratio - c_3 at m = 3, eps = 0.01",
+      "ratio": null,
+      "raw": "0.000593",
+      "tex": "0.000593",
+      "word": null
+    },
+    "bin_m3_gap_e3": {
+      "auxiliary": false,
+      "key": "bin_m3_gap_e3",
+      "note": "Excess ratio - c_3 at m = 3, eps = 0.001",
+      "ratio": null,
+      "raw": "0.000059",
+      "tex": "0.000059",
+      "word": null
+    },
+    "bin_m3_gap_e4": {
+      "auxiliary": false,
+      "key": "bin_m3_gap_e4",
+      "note": "Excess ratio - c_3 at m = 3, eps = 0.0001",
+      "ratio": null,
+      "raw": "0.000006",
+      "tex": "0.000006",
+      "word": null
+    },
+    "bin_m3_slope": {
+      "auxiliary": false,
+      "key": "bin_m3_slope",
+      "note": "((m - 1)/(2m) - c_m/4)/ln 2 at m = 3",
+      "ratio": null,
+      "raw": "0.058937",
+      "tex": "0.058937",
+      "word": null
+    },
+    "c_inf": {
+      "auxiliary": false,
+      "key": "c_inf",
+      "note": "Asymptotic limit 1 / ln 2 of c_m as m -> infinity",
+      "ratio": null,
+      "raw": "1.442695",
+      "tex": "1.442695",
+      "word": null
+    },
+    "c_m100": {
+      "auxiliary": false,
+      "key": "c_m100",
+      "note": "Sharp lower bound constant c_100",
+      "ratio": null,
+      "raw": "1.435457",
+      "tex": "1.435457",
+      "word": null
+    },
+    "c_m16": {
+      "auxiliary": false,
+      "key": "c_m16",
+      "note": "Sharp lower bound constant c_16",
+      "ratio": null,
+      "raw": "1.396641",
+      "tex": "1.396641",
+      "word": null
+    },
+    "c_m2": {
+      "auxiliary": false,
+      "key": "c_m2",
+      "note": "Exact constant c_2 = 1",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": null
+    },
+    "c_m3": {
+      "auxiliary": false,
+      "key": "c_m3",
+      "note": "Sharp lower bound constant c_3",
+      "ratio": null,
+      "raw": "1.169925",
+      "tex": "1.169925",
+      "word": null
+    },
+    "c_m4": {
+      "auxiliary": false,
+      "key": "c_m4",
+      "note": "Sharp lower bound constant c_4",
+      "ratio": null,
+      "raw": "1.245112",
+      "tex": "1.245112",
+      "word": null
+    },
+    "c_m40": {
+      "auxiliary": false,
+      "key": "c_m40",
+      "note": "Sharp lower bound constant c_40",
+      "ratio": null,
+      "raw": "1.424509",
+      "tex": "1.424509",
+      "word": null
+    },
+    "c_m5": {
+      "auxiliary": false,
+      "key": "c_m5",
+      "note": "Sharp lower bound constant c_5",
+      "ratio": null,
+      "raw": "1.287712",
+      "tex": "1.287712",
+      "word": null
+    },
+    "c_m8": {
+      "auxiliary": false,
+      "key": "c_m8",
+      "note": "Sharp lower bound constant c_8",
+      "ratio": null,
+      "raw": "1.348516",
+      "tex": "1.348516",
+      "word": null
+    },
+    "edge_m3_avg": {
+      "auxiliary": false,
+      "key": "edge_m3_avg",
+      "note": "avgPairJSCoord(3, (0, 1, 1)) = (ln 2)/3",
+      "ratio": null,
+      "raw": "0.231049",
+      "tex": "0.231049",
+      "word": null
+    },
+    "edge_m3_gjs": {
+      "auxiliary": false,
+      "key": "edge_m3_gjs",
+      "note": "gjsCoord(3, (0, 1, 1)) = (2/3) ln(3/2)",
+      "ratio": null,
+      "raw": "0.270310",
+      "tex": "0.270310",
+      "word": null
+    },
+    "kappa_n2": {
+      "auxiliary": false,
+      "key": "kappa_n2",
+      "note": "Curvature ratio c_3 * 3 / (c_2 * 4) < 1 at n = 2",
+      "ratio": null,
+      "raw": "0.877444",
+      "tex": "0.877444",
+      "word": null
+    },
+    "q_m100": {
+      "auxiliary": false,
+      "key": "q_m100",
+      "note": "Local quadratic / chi-squared ratio 2(100-1)/100",
+      "ratio": null,
+      "raw": "1.980000",
+      "tex": "1.980000",
+      "word": null
+    },
+    "q_m16": {
+      "auxiliary": false,
+      "key": "q_m16",
+      "note": "Local quadratic / chi-squared ratio 2(16-1)/16",
+      "ratio": null,
+      "raw": "1.875000",
+      "tex": "1.875000",
+      "word": null
+    },
+    "q_m3": {
+      "auxiliary": false,
+      "key": "q_m3",
+      "note": "Local quadratic / chi-squared ratio 2(3-1)/3",
+      "ratio": null,
+      "raw": "1.333333",
+      "tex": "1.333333",
+      "word": null
+    },
+    "q_m4": {
+      "auxiliary": false,
+      "key": "q_m4",
+      "note": "Local quadratic / chi-squared ratio 2(4-1)/4",
+      "ratio": null,
+      "raw": "1.500000",
+      "tex": "1.500000",
+      "word": null
+    },
+    "q_m40": {
+      "auxiliary": false,
+      "key": "q_m40",
+      "note": "Local quadratic / chi-squared ratio 2(40-1)/40",
+      "ratio": null,
+      "raw": "1.950000",
+      "tex": "1.950000",
+      "word": null
+    },
+    "q_m5": {
+      "auxiliary": false,
+      "key": "q_m5",
+      "note": "Local quadratic / chi-squared ratio 2(5-1)/5",
+      "ratio": null,
+      "raw": "1.600000",
+      "tex": "1.600000",
+      "word": null
+    },
+    "q_m8": {
+      "auxiliary": false,
+      "key": "q_m8",
+      "note": "Local quadratic / chi-squared ratio 2(8-1)/8",
+      "ratio": null,
+      "raw": "1.750000",
+      "tex": "1.750000",
+      "word": null
+    },
+    "r_edge_m100": {
+      "auxiliary": false,
+      "key": "r_edge_m100",
+      "note": "Hilbert-embedding edge ceiling at m = 100",
+      "ratio": null,
+      "raw": "1.430273",
+      "tex": "1.430273",
+      "word": null
+    },
+    "r_edge_m16": {
+      "auxiliary": false,
+      "key": "r_edge_m16",
+      "note": "Hilbert-embedding edge ceiling at m = 16",
+      "ratio": null,
+      "raw": "1.364876",
+      "tex": "1.364876",
+      "word": null
+    },
+    "r_edge_m3": {
+      "auxiliary": false,
+      "key": "r_edge_m3",
+      "note": "Hilbert-embedding edge ceiling at m = 3",
+      "ratio": null,
+      "raw": "1.021548",
+      "tex": "1.021548",
+      "word": null
+    },
+    "r_edge_m4": {
+      "auxiliary": false,
+      "key": "r_edge_m4",
+      "note": "Hilbert-embedding edge ceiling at m = 4",
+      "ratio": null,
+      "raw": "1.128429",
+      "tex": "1.128429",
+      "word": null
+    },
+    "r_edge_m40": {
+      "auxiliary": false,
+      "key": "r_edge_m40",
+      "note": "Hilbert-embedding edge ceiling at m = 40",
+      "ratio": null,
+      "raw": "1.411619",
+      "tex": "1.411619",
+      "word": null
+    },
+    "r_edge_m5": {
+      "auxiliary": false,
+      "key": "r_edge_m5",
+      "note": "Hilbert-embedding edge ceiling at m = 5",
+      "ratio": null,
+      "raw": "1.191978",
+      "tex": "1.191978",
+      "word": null
+    },
+    "r_edge_m8": {
+      "auxiliary": false,
+      "key": "r_edge_m8",
+      "note": "Hilbert-embedding edge ceiling at m = 8",
+      "ratio": null,
+      "raw": "1.286597",
+      "tex": "1.286597",
+      "word": null
+    },
+    "spike_m100": {
+      "auxiliary": false,
+      "key": "spike_m100",
+      "note": "Spike ratio log_2(100) at (1, 0, ..., 0)",
+      "ratio": null,
+      "raw": "6.643856",
+      "tex": "6.643856",
+      "word": null
+    },
+    "spike_m16": {
+      "auxiliary": false,
+      "key": "spike_m16",
+      "note": "Spike ratio log_2(16) at (1, 0, ..., 0)",
+      "ratio": null,
+      "raw": "4.000000",
+      "tex": "4.000000",
+      "word": null
+    },
+    "spike_m3": {
+      "auxiliary": false,
+      "key": "spike_m3",
+      "note": "Spike ratio log_2(3) at (1, 0, ..., 0)",
+      "ratio": null,
+      "raw": "1.584963",
+      "tex": "1.584963",
+      "word": null
+    },
+    "spike_m4": {
+      "auxiliary": false,
+      "key": "spike_m4",
+      "note": "Spike ratio log_2(4) at (1, 0, ..., 0)",
+      "ratio": null,
+      "raw": "2.000000",
+      "tex": "2.000000",
+      "word": null
+    },
+    "spike_m40": {
+      "auxiliary": false,
+      "key": "spike_m40",
+      "note": "Spike ratio log_2(40) at (1, 0, ..., 0)",
+      "ratio": null,
+      "raw": "5.321928",
+      "tex": "5.321928",
+      "word": null
+    },
+    "spike_m5": {
+      "auxiliary": false,
+      "key": "spike_m5",
+      "note": "Spike ratio log_2(5) at (1, 0, ..., 0)",
+      "ratio": null,
+      "raw": "2.321928",
+      "tex": "2.321928",
+      "word": null
+    },
+    "spike_m8": {
+      "auxiliary": false,
+      "key": "spike_m8",
+      "note": "Spike ratio log_2(8) at (1, 0, ..., 0)",
+      "ratio": null,
+      "raw": "3.000000",
+      "tex": "3.000000",
+      "word": null
+    },
+    "stress_min_m16": {
+      "auxiliary": false,
+      "key": "stress_min_m16",
+      "note": "Minimum sampled ratio over 2000 random vectors at m = 16",
+      "ratio": null,
+      "raw": "1.399514",
+      "tex": "1.399514",
+      "word": null
+    },
+    "stress_min_m3": {
+      "auxiliary": false,
+      "key": "stress_min_m3",
+      "note": "Minimum sampled ratio over 2000 random vectors at m = 3",
+      "ratio": null,
+      "raw": "1.169931",
+      "tex": "1.169931",
+      "word": null
+    },
+    "stress_min_m4": {
+      "auxiliary": false,
+      "key": "stress_min_m4",
+      "note": "Minimum sampled ratio over 2000 random vectors at m = 4",
+      "ratio": null,
+      "raw": "1.245926",
+      "tex": "1.245926",
+      "word": null
+    },
+    "stress_min_m5": {
+      "auxiliary": false,
+      "key": "stress_min_m5",
+      "note": "Minimum sampled ratio over 2000 random vectors at m = 5",
+      "ratio": null,
+      "raw": "1.288105",
+      "tex": "1.288105",
+      "word": null
+    },
+    "stress_min_m8": {
+      "auxiliary": false,
+      "key": "stress_min_m8",
+      "note": "Minimum sampled ratio over 2000 random vectors at m = 8",
+      "ratio": null,
+      "raw": "1.350184",
+      "tex": "1.350184",
+      "word": null
+    },
+    "stress_per_m": {
+      "auxiliary": false,
+      "key": "stress_per_m",
+      "note": "input_param: seeded random coordinate vectors checked per dimension m",
+      "ratio": null,
+      "raw": "2000",
+      "tex": "2000",
+      "word": "two thousand"
+    },
+    "stress_total_samples": {
+      "auxiliary": false,
+      "key": "stress_total_samples",
+      "note": "Total evaluated seeded random vectors across m in {3, 4, 5, 8, 16}",
+      "ratio": null,
+      "raw": "10000",
+      "tex": "10{,}000",
+      "word": "ten thousand"
+    },
+    "tstar_n10": {
+      "auxiliary": false,
+      "key": "tstar_n10",
+      "note": "Exact inflection root t_10* in (0, 1)",
+      "ratio": null,
+      "raw": "0.507104",
+      "tex": "0.507104",
+      "word": null
+    },
+    "tstar_n2": {
+      "auxiliary": false,
+      "key": "tstar_n2",
+      "note": "Exact inflection root t_2* in (0, 1)",
+      "ratio": null,
+      "raw": "0.509775",
+      "tex": "0.509775",
+      "word": null
+    },
+    "tstar_n3": {
+      "auxiliary": false,
+      "key": "tstar_n3",
+      "note": "Exact inflection root t_3* in (0, 1)",
+      "ratio": null,
+      "raw": "0.514135",
+      "tex": "0.514135",
+      "word": null
+    },
+    "tstar_n4": {
+      "auxiliary": false,
+      "key": "tstar_n4",
+      "note": "Exact inflection root t_4* in (0, 1)",
+      "ratio": null,
+      "raw": "0.513205",
+      "tex": "0.513205",
+      "word": null
+    },
+    "witness_m3_c_hi": {
+      "auxiliary": false,
+      "key": "witness_m3_c_hi",
+      "note": "Target C = c_3 + 0.01 in distribution sharpness check",
+      "ratio": null,
+      "raw": "1.179925",
+      "tex": "1.179925",
+      "word": null
+    },
+    "witness_m3_eps": {
+      "auxiliary": false,
+      "key": "witness_m3_eps",
+      "note": "Explicit Lean witness eps* at m = 3, C = c_3 + 0.01",
+      "ratio": null,
+      "raw": "0.001155",
+      "tex": "0.001155",
+      "word": null
+    },
+    "witness_m3_ratio": {
+      "auxiliary": false,
+      "key": "witness_m3_ratio",
+      "note": "Achieved binary-channel ratio at eps*, m = 3",
+      "ratio": null,
+      "raw": "1.169993",
+      "tex": "1.169993",
+      "word": null
+    }
+  }
+}
