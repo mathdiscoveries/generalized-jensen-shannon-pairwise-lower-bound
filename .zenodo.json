@@ -69,6 +69,11 @@
       "identifier": "https://doi.org/10.1186/1029-242X-2011-101",
       "relation": "references",
       "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.21857/mzvkptqwg9",
+      "relation": "references",
+      "resource_type": "publication-article"
     }
   ]
 }

@@ -136,7 +136,7 @@ sources:
     location: "https://arxiv.org/abs/1508.00335"
     relationship: background
     author_endorsement: n/a
-    note: "IEEE Trans. Inform. Theory 62(11) (2016), 5973-6006; DOI 10.1109/TIT.2016.2603151. Survey of pairwise f-divergence inequalities (full text checked)."
+    note: "IEEE Trans. Inform. Theory 62(11) (2016), 5973-6006; DOI 10.1109/TIT.2016.2603151. Inequalities between f-divergences of one pair of distributions (full text checked)."
   - title: "The Differential Entropy of Mixtures: New Bounds and Applications"
     authors:
       - "James Melbourne"
@@ -170,6 +170,38 @@ sources:
     relationship: background
     author_endorsement: n/a
     note: "J. Inequal. Appl. 2011, article 101. Half-convex-function method associated with the reduction in LeaveOneOut.lean; located by metadata only, not read and not relied on (the reduction is proved in full in half_convex_sum)."
+  - title: "Generalizations of Popoviciu's inequality"
+    authors:
+      - "Darij Grinberg"
+    id: "arXiv:0803.2958"
+    type: paper
+    location: "https://arxiv.org/abs/0803.2958"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "Universal bounds for the Holevo quantity, coherent information \\\\ and the Jensen-Shannon divergence"
+    authors:
+      - "Wojciech Roga"
+      - "Mark Fannes"
+      - "Karol Zyczkowski"
+    id: "arXiv:1004.4782"
+    type: paper
+    location: "https://arxiv.org/abs/1004.4782"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "Combinatorial extensions of Popoviciu’s inequality via Abel-Gontscharoff polynomial with applications in information theory"
+    authors:
+      - "Saad Ihsan Butt"
+      - "Tahir Rasheed"
+      - "Đilda Pečarić"
+      - "Josip Pečarić"
+    id: "doi:10.21857/mzvkptqwg9"
+    type: paper
+    location: "https://doi.org/10.21857/mzvkptqwg9"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
 
 related_formalizations: []
 
@@ -184,7 +216,7 @@ automation:
     - method: agent
       models: []
       framework: "AI systems"
-      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with local Lean 4 kernel checking (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library, while Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission); individual AI model names, versions, and session logs are not included in this archive."
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with local Lean 4 kernel checking (archived lake build and Verify.lean axiom checks on the implementation library, while Challenge.lean holds Palomar Comparator sorry placeholders and verification/Comparator checking of Solution.lean against Challenge.lean runs in the Palomar submission pipeline after submission); individual AI model names, versions, and session logs are not included in this archive."
       cost:
         wall_time: "not tracked"
         spend_usd: "not tracked"
