@@ -33,7 +33,7 @@ sources:
     location: "https://doi.org/10.5281/zenodo.25299227"
     relationship: formalizes
     author_endorsement: participated
-    note: "Companion catalog record (https://mathdiscoveries.org/results/generalized-jensen-shannon-pairwise-lower-bound). Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+    note: "Companion preprint (https://mathdiscoveries.org/results/generalized-jensen-shannon-pairwise-lower-bound). Challenge.lean states its four results. C01, the sharp lower bound: for every m >= 3 and every m probability distributions on Fin k, I_unif(P) >= (m - 1) log_2(m / (m - 1)) * avgPairwiseJS(P). C02, the two-row identity: I_unif(P) = avgPairwiseJS(P) for every real 2 x k table. C03, boundary-vector equality: for every m >= 3 the coordinate form of C01 is an equality at (0, 1, ..., 1), where the average pairwise term is (ln 2) / m. C04, binary-channel sharpness: for every m >= 3 and every C > (m - 1) log_2(m / (m - 1)), some m distributions on two letters satisfy I_unif(P) < C * avgPairwiseJS(P). Generated and checked by AI systems. No human mathematician has yet refereed the proof."
   - title: "Divergence Measures Based on the Shannon Entropy"
     authors:
       - "Jianhua Lin"
@@ -115,9 +115,9 @@ sources:
     id: "arXiv:0806.4472"
     type: paper
     location: "https://arxiv.org/abs/0806.4472"
-    relationship: background
+    relationship: adapts
     author_endorsement: n/a
-    note: "Phys. Rev. A 79 (2009), 052311; DOI 10.1103/PhysRevA.79.052311. Isometric Hilbert-space embedding of sqrt(JS) (Theorem 4; full text checked)."
+    note: "Phys. Rev. A 79 (2009), 052311; DOI 10.1103/PhysRevA.79.052311. Isometric Hilbert-space embedding of sqrt(JS) (Theorem 4; full text checked, in the arXiv version). The companion preprint uses Theorem 4 to compare average pairwise JS with the mean JS to the mixture. The resulting edge ceiling, taken at (0, 1, ..., 1), is the benchmark r_edge_m* that its computation script evaluates for m = 3, 4, 5, 8, 16, 40 and 100. No Lean theorem here states or uses the embedding or the ceiling."
   - title: "Metrics for More Than Two Points at Once"
     authors:
       - "David H. Wolpert"
