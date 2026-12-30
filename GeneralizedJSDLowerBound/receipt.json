@@ -180,9 +180,10 @@
     "verify_axiom_queries_count": 12,
     "trusted_definition_surface": [],
     "custom_definition_count": 0,
-    "spec_comparator_checked": 11,
+    "spec_comparator_checked": 12,
     "spec_comparator_theorems_checked": 4,
-    "spec_comparator_definitions_checked": 7,
+    "spec_comparator_definitions_checked": 8,
+    "spec_helpers_compared": [],
     "spec_mismatches": []
   },
   "kernel_fidelity": {

@@ -167,9 +167,9 @@ sources:
     id: "doi:10.1186/1029-242X-2011-101"
     type: paper
     location: "https://doi.org/10.1186/1029-242X-2011-101"
-    relationship: background
+    relationship: adapts
     author_endorsement: n/a
-    note: "J. Inequal. Appl. 2011, article 101. Half-convex-function method associated with the reduction in LeaveOneOut.lean; located by metadata only, not read and not relied on (the reduction is proved in full in half_convex_sum)."
+    note: "J. Inequal. Appl. 2011, article 101. GeneralizedJSDLowerBound/LeaveOneOut.lean (half_convex_sum, used via loo_univariate_normalized and gjs_loo_step in coord_ineq_all and gjs_ge_const_mul_avg_pairwise_js) adapts the sufficiency direction of the right-convex / half-convex discrete Jensen reduction — specifically the equal-weight, equality-mean specialization (n + 1 variables on [0, M] with n >= 1, s = 1, and M >= (n + 1) / n) of the WRCF-Theorem (Section 2, eqs. (16)–(18); proof method in Section 4) and the right-convex case of the HCF-Theorem (Section 1, eqs. (5)–(6)) and WHCF-Theorem (Section 2, eqs. (22)–(24)) — proved in Lean by a self-contained argument (full text read; cited places recorded in sources/references-checked.md)."
   - title: "Generalizations of Popoviciu's inequality"
     authors:
       - "Darij Grinberg"
@@ -179,11 +179,11 @@ sources:
     relationship: background
     author_endorsement: not-contacted
     note: "Background prior-work reference surfaced in litsearch."
-  - title: "Universal bounds for the Holevo quantity, coherent information \\\\ and the Jensen-Shannon divergence"
+  - title: "Universal bounds for the Holevo quantity, coherent information and the Jensen-Shannon divergence"
     authors:
       - "Wojciech Roga"
       - "Mark Fannes"
-      - "Karol Zyczkowski"
+      - "Karol Życzkowski"
     id: "arXiv:1004.4782"
     type: paper
     location: "https://arxiv.org/abs/1004.4782"
