@@ -51,7 +51,7 @@ sources:
     location: "https://doi.org/10.1007/BF00537520"
     relationship: background
     author_endorsement: n/a
-    note: "Z. Wahrscheinlichkeitstheorie verw. Gebiete 14 (1969), 149-160. Defines the information radius (Definition 2.1); at equal weights and order 1 the unique center is the mixture (Theorem 2.2), so I_unif(P) is ln 2 times K_1; range bounds in Lemma 2.5 and Theorems 2.8, 2.9. Full text read from a library copy; no pairwise comparison."
+    note: "Z. Wahrscheinlichkeitstheorie verw. Gebiete 14 (1969), 149-160. Defines the information radius (Definition 2.1); at equal weights and order 1 the unique center is the mixture (Theorem 2.2), so I_unif(P) is ln 2 times K_1; range bounds in Lemma 2.5 and Theorems 2.8, 2.9. Full text read from a library copy; no pairwise comparison. The December 26, 2026 search (C2) used Nielsen (C9, Section 2) because Sibson was inaccessible then. The full reading used the separate library copy PR-0058."
   - title: "Divergences and Risks for Multiclass Experiments"
     authors:
       - "Darío García-García"
@@ -80,7 +80,7 @@ sources:
     location: "https://arxiv.org/abs/1706.02419"
     relationship: background
     author_endorsement: n/a
-    note: "Entropy 19(7) (2017), 361. Pairwise Chernoff and KL mixture-entropy bounds (checked)."
+    note: "Entropy 19(7) (2017), 361. Pairwise Chernoff and KL mixture-entropy bounds (checked). For uniform weights on P_1 = (1,0) and P_i = (1-epsilon,epsilon), 2 <= i <= m, m >= 3, 0 <= epsilon <= 1, the Bhattacharyya information bound from arXiv:1706.02419v4 (12) has right slope (m-1)/m^2 in nats at epsilon = 0. This is below the average pairwise JS slope ln(2)/m only at m = 3 in this range (C5). It exceeds that slope for every m >= 4 but always falls short of the slope of c_m times the average, ((m-1)/m) ln(m/(m-1))."
   - title: "On the Jensen-Shannon Symmetrization of Distances Relying on Abstract Means"
     authors:
       - "Frank Nielsen"
@@ -107,7 +107,7 @@ sources:
     location: "https://arxiv.org/abs/2601.08929"
     relationship: background
     author_endorsement: n/a
-    note: "arXiv:2601.08929v3 (2026). Contextual background on positive-semidefinite mutual-information Gram matrices of f-divergences (checked)."
+    note: "arXiv:2601.08929v3 (2026). Contextual background on positive-semidefinite mutual-information Gram matrices of f-divergences (checked). Theorem II.1 assumes finite convex f on (0,infinity), f(1) = 0 and finite f(0+). The f-mutual-information matrix is positive semidefinite for all finite families of finite-alphabet random variables with finite matrix entries iff for some real c and nonnegative a_k, f(t)+c(t-1) equals the sum of a_k(t-1)^k over k >= 2 for all t > 0. C11 omitted the linear normalization, which leaves the divergence unchanged."
   - title: "Properties of Classical and Quantum Jensen-Shannon Divergence"
     authors:
       - "Jop Briët"
@@ -117,7 +117,7 @@ sources:
     location: "https://arxiv.org/abs/0806.4472"
     relationship: adapts
     author_endorsement: n/a
-    note: "Phys. Rev. A 79 (2009), 052311; DOI 10.1103/PhysRevA.79.052311. Isometric Hilbert-space embedding of sqrt(JS) (Theorem 4; full text checked, in the arXiv version). The companion preprint uses Theorem 4 to compare average pairwise JS with the mean JS to the mixture. The resulting edge ceiling, taken at (0, 1, ..., 1), is the benchmark r_edge_m* that its computation script evaluates for m = 3, 4, 5, 8, 16, 40 and 100. No Lean theorem here states or uses the embedding or the ceiling."
+    note: "Phys. Rev. A 79 (2009), 052311; DOI 10.1103/PhysRevA.79.052311. Isometric Hilbert-space embedding of sqrt(JS) (Theorem 4; full text checked, in the arXiv version). The companion preprint uses Theorem 4 to compare average pairwise JS with the mean JS to the mixture. The resulting edge ceiling, taken at (0, 1, ..., 1), is the benchmark r_edge_m* that its computation script evaluates for m = 3, 4, 5, 8, 16, 40 and 100. No Lean theorem here states or uses the embedding or the ceiling. For 0 < alpha <= 2, arXiv:0806.4472v4 proves the isometric Hilbert embedding of sqrt(JD_alpha) for classical discrete laws (Theorem 4). The quantum results for sqrt(QJD_alpha) cover qubits (Theorem 5), pure states (Theorem 7) and, by simultaneous diagonalization and Theorem 4, mutually commuting states. C3 overstates the mixed-state scope."
   - title: "Metrics for More Than Two Points at Once"
     authors:
       - "David H. Wolpert"
@@ -136,7 +136,7 @@ sources:
     location: "https://arxiv.org/abs/1508.00335"
     relationship: background
     author_endorsement: n/a
-    note: "IEEE Trans. Inform. Theory 62(11) (2016), 5973-6006; DOI 10.1109/TIT.2016.2603151. Inequalities between f-divergences of one pair of distributions (full text checked)."
+    note: "IEEE Trans. Inform. Theory 62(11) (2016), 5973-6006; DOI 10.1109/TIT.2016.2603151. Inequalities between f-divergences of one pair of distributions (full text checked). For C12, arXiv:1508.00335v7 places equation (146) in Section III and equations (183)-(184) in Section IV."
   - title: "The Differential Entropy of Mixtures: New Bounds and Applications"
     authors:
       - "James Melbourne"

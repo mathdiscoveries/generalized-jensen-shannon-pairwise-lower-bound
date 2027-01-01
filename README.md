@@ -50,4 +50,18 @@ Related background works (each entry says whether its text was read):
 - Wojciech Roga, Mark Fannes, Karol Życzkowski, "Universal bounds for the Holevo quantity, coherent information and the Jensen-Shannon divergence" ([arXiv:1004.4782](https://arxiv.org/abs/1004.4782)) (full text read).
 - Saad Ihsan Butt, Tahir Rasheed, Đilda Pečarić, Josip Pečarić, "Combinatorial extensions of Popoviciu’s inequality via Abel-Gontscharoff polynomial with applications in information theory" ([doi:10.21857/mzvkptqwg9](https://doi.org/10.21857/mzvkptqwg9)) (full text read).
 
+## Corrections to the December 26, 2026 literature search
+
+These notes correct five rows of the original search log `evidence/prior-work/ouro-novelty/litsearch.md`.
+
+- **C2.** The December 26 search used Nielsen (2021, C9, §2) for Sibson's information radius because the searchers could not open Sibson (1969). The full reading of Sibson came separately from the library copy recorded under PR-0058.
+- **C3.** For $0<\alpha\le 2$, [Briët and Harremoës](https://arxiv.org/pdf/0806.4472v4) prove that $\sqrt{\mathrm{JD}_\alpha}$ embeds isometrically in a real Hilbert space for classical discrete laws (Theorem 4). For $\sqrt{\mathrm{QJD}_\alpha}$ they cover qubits (Theorem 5) and pure states (Theorem 7). Mutually commuting states reduce to Theorem 4 by simultaneous diagonalization. These results do not cover arbitrary mixed states in all dimensions.
+- **C5.** Give equal weights to $P_1=(1,0)$ and $P_i=(1-\varepsilon,\varepsilon)$ for $2\le i\le m$, with $m\ge 3$ and $0\le\varepsilon\le1$. Put $b=\sqrt{1-\varepsilon}$. Subtracting the conditional entropy in [Kolchinsky and Tracey, equation (12)](https://arxiv.org/pdf/1706.02419v4) gives the Bhattacharyya lower bound on mutual information in nats
+
+  $$B(\varepsilon)=-\frac1m\left[\ln\frac{1+(m-1)b}{m}+(m-1)\ln\frac{m-1+b}{m}\right].$$
+
+  Its right derivative $B'(0+)=(m-1)/m^2$ lies below the slope $(\ln 2)/m$ of the average pairwise JS at $m=3$ and above it for every $m\ge4$, since $2/3<\ln 2<3/4$. It stays strictly below the slope of $c_m$ times that average, $\frac{m-1}{m}\ln\frac{m}{m-1}$, since $\ln\frac{m}{m-1}>1/m$.
+- **C11.** [Robertson, Theorem II.1](https://arxiv.org/pdf/2601.08929v3) assumes a finite convex $f:(0,\infty)\to\mathbb R$ with $f(1)=0$ and finite $f(0+)$. The matrix $(I_f(X_i;X_j))_{i,j}$ is positive semidefinite for every finite family of finite-alphabet random variables with finite matrix entries if and only if there exist $c\in\mathbb R$ and $a_k\ge0$ such that $f(t)+c(t-1)=\sum_{k=2}^{\infty}a_k(t-1)^k$ for every $t>0$. Adding the linear term leaves the divergence unchanged.
+- **C12.** In [Sason and Verdú](https://arxiv.org/pdf/1508.00335v7), equation (146) belongs to §III. Equations (183)–(184) belong to §IV.
+
 Note: `READER_CHECKSUMS.json` maps each shipped file whose bytes differ from the audited source file to the copy supplied here: `reader_sha256` is the digest of the shipped file in this repository, and `source_sha256` is the digest of the source file before reader-copy edits. A Lean file whose comments changed after an earlier audit, with its Lean code unchanged, also carries its digest at that audit. `per_file_sha256` in `receipt.json` lists only Lean files, as shipped; for the other files named in `READER_CHECKSUMS.json`, that list is the source.
