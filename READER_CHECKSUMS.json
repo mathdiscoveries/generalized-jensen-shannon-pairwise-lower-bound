@@ -4,10 +4,10 @@
   "files": [
     {
       "path": ".zenodo.json",
-      "source_sha256": "44b43c88196eafa3996c52b214b44b93195b1653cf2997d7104caffdcd6e6e04",
-      "source_lines": 69,
-      "reader_sha256": "a2d4e97630e85ca8a6a6452c1828a64d821d16b3be34d40bc1dafaf68b3c5d93",
-      "reader_lines": 79,
+      "source_sha256": "f92b7b426449c2d7d677446582e14982e8c139be5fd3da5a6e89b97d471b5799",
+      "source_lines": 74,
+      "reader_sha256": "07d518f36c0e3e929d20b6e980d4aaed7131ebbacde8e08902563b15bbd687ab",
+      "reader_lines": 119,
       "summary": "standalone reader metadata export"
     },
     {
@@ -59,7 +59,7 @@
     },
     {
       "path": "GeneralizedJSDLowerBound/receipt.json",
-      "source_sha256": "56aec51a1eb059ec251af3457797e45e9c6eab5d7baa953857d87df762a9831a",
+      "source_sha256": "5cf0e04f87f906c862f4cfbe6562aa25934f26d0af1aad0e53529f86d8142301",
       "source_lines": 974,
       "reader_sha256": "9cb64dcd516f5e33b590be867a024e78d585dd756c956c268b694f3d99659caa",
       "reader_lines": 826,

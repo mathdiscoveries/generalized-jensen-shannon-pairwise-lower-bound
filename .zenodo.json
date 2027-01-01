@@ -74,6 +74,46 @@
       "identifier": "https://doi.org/10.21857/mzvkptqwg9",
       "relation": "references",
       "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://proceedings.mlr.press/v23/garcia12.html",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/0806.4472",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/nlin/0404032",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1508.00335",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1805.11257",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2004.11197",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/0803.2958",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1004.4782",
+      "relation": "references",
+      "resource_type": "publication-preprint"
     }
   ]
 }
