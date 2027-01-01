@@ -52,7 +52,7 @@ Related background works (each entry says whether its text was read):
 
 ## Corrections to the December 26, 2026 literature search
 
-These notes correct five rows of the original search log `evidence/prior-work/ouro-novelty/litsearch.md`.
+These notes correct five rows of the original search log of that date. The log itself is not part of this package.
 
 - **C2.** The December 26 search used Nielsen (2021, C9, §2) for Sibson's information radius because the searchers could not open Sibson (1969). The full reading of Sibson came separately from the library copy recorded under PR-0058.
 - **C3.** For $0<\alpha\le 2$, [Briët and Harremoës](https://arxiv.org/pdf/0806.4472v4) prove that $\sqrt{\mathrm{JD}_\alpha}$ embeds isometrically in a real Hilbert space for classical discrete laws (Theorem 4). For $\sqrt{\mathrm{QJD}_\alpha}$ they cover qubits (Theorem 5) and pure states (Theorem 7). Mutually commuting states reduce to Theorem 4 by simultaneous diagonalization. These results do not cover arbitrary mixed states in all dimensions.
