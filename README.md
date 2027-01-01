@@ -1,4 +1,4 @@
-# Sharp Lower Bound Comparing Generalized and Average Pairwise Jensen–Shannon Divergence
+# Sharp lower bound comparing generalized and average pairwise Jensen-Shannon divergence
 
 Lean 4 + Mathlib formalization packaged for the Palomar Registry.
 

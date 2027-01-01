@@ -2,7 +2,7 @@
 version: "v0.4"
 
 project:
-  name: "Sharp Lower Bound Comparing Generalized and Average Pairwise Jensen-Shannon Divergence"
+  name: "Sharp lower bound comparing generalized and average pairwise Jensen-Shannon divergence"
   description: >-
     This Lean 4 + Mathlib formalization proves 4 theorems unconditionally in pure
     kernel: for every integer m >= 3, every finite alphabet Fin k, and every
@@ -25,7 +25,7 @@ classification:
   msc2020: ["94A17", "26D15", "60E15"]
 
 sources:
-  - title: "Sharp Lower Bound Comparing Generalized and Average Pairwise Jensen-Shannon Divergence"
+  - title: "Sharp lower bound comparing generalized and average pairwise Jensen-Shannon divergence"
     authors:
       - "Tyler B. Hughes"
     id: "https://doi.org/10.5281/zenodo.25299227"
