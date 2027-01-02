@@ -2,7 +2,7 @@
 version: "v0.4"
 
 project:
-  name: "Sharp lower bound comparing generalized and average pairwise Jensen-Shannon divergence"
+  name: "Sharp pairwise lower bound for generalized JSD"
   description: >-
     This Lean 4 + Mathlib formalization proves 4 theorems unconditionally in pure
     kernel: for every integer m >= 3, every finite alphabet Fin k, and every
@@ -25,7 +25,7 @@ classification:
   msc2020: ["94A17", "26D15", "60E15"]
 
 sources:
-  - title: "Sharp lower bound comparing generalized and average pairwise Jensen-Shannon divergence"
+  - title: "Sharp pairwise lower bound for generalized JSD"
     authors:
       - "Tyler B. Hughes"
     id: "https://doi.org/10.5281/zenodo.25299227"
@@ -78,9 +78,9 @@ sources:
     id: "arXiv:1706.02419"
     type: paper
     location: "https://arxiv.org/abs/1706.02419"
-    relationship: background
+    relationship: adapts
     author_endorsement: n/a
-    note: "Entropy 19(7) (2017), 361. Pairwise Chernoff and KL mixture-entropy bounds (checked). For uniform weights on P_1 = (1,0) and P_i = (1-epsilon,epsilon), 2 <= i <= m, m >= 3, 0 <= epsilon <= 1, the Bhattacharyya information bound from arXiv:1706.02419v4 (12) has right slope (m-1)/m^2 in nats at epsilon = 0. This is below the average pairwise JS slope ln(2)/m only at m = 3 in this range (C5). It exceeds that slope for every m >= 4 but always falls short of the slope of c_m times the average, ((m-1)/m) ln(m/(m-1))."
+    note: "Entropy 19(7) (2017), 361. Pairwise Chernoff and KL mixture-entropy bounds (checked). Note C5 in README.md specializes the Bhattacharyya lower bound, equation (12) of arXiv:1706.02419v4, to one family of binary channels and compares slopes at epsilon = 0. This is a written comparison. No Lean theorem here states or uses equation (12), its specialization or these slopes. For uniform weights on P_1 = (1,0) and P_i = (1-epsilon,epsilon), 2 <= i <= m, m >= 3, 0 <= epsilon <= 1, the Bhattacharyya information bound from arXiv:1706.02419v4 (12) has right slope (m-1)/m^2 in nats at epsilon = 0. This is below the average pairwise JS slope ln(2)/m only at m = 3 in this range (C5). It exceeds that slope for every m >= 4 but always falls short of the slope of c_m times the average, ((m-1)/m) ln(m/(m-1))."
   - title: "On the Jensen-Shannon Symmetrization of Distances Relying on Abstract Means"
     authors:
       - "Frank Nielsen"
@@ -117,7 +117,7 @@ sources:
     location: "https://arxiv.org/abs/0806.4472"
     relationship: adapts
     author_endorsement: n/a
-    note: "Phys. Rev. A 79 (2009), 052311; DOI 10.1103/PhysRevA.79.052311. Isometric Hilbert-space embedding of sqrt(JS) (Theorem 4; full text checked, in the arXiv version). The companion preprint uses Theorem 4 to compare average pairwise JS with the mean JS to the mixture. The resulting edge ceiling, taken at (0, 1, ..., 1), is the benchmark r_edge_m* that its computation script evaluates for m = 3, 4, 5, 8, 16, 40 and 100. No Lean theorem here states or uses the embedding or the ceiling. For 0 < alpha <= 2, arXiv:0806.4472v4 proves the isometric Hilbert embedding of sqrt(JD_alpha) for classical discrete laws (Theorem 4). The quantum results for sqrt(QJD_alpha) cover qubits (Theorem 5), pure states (Theorem 7) and, by simultaneous diagonalization and Theorem 4, mutually commuting states. C3 overstates the mixed-state scope."
+    note: "Phys. Rev. A 79 (2009), 052311; DOI 10.1103/PhysRevA.79.052311. Isometric Hilbert-space embedding of sqrt(JS) (Theorem 4; full text checked, in the arXiv version). The companion preprint uses Theorem 4 to compare average pairwise JS with the mean JS to the mixture. The resulting edge ceiling, taken at (0, 1, ..., 1), is the benchmark r_edge_m* that its computation script evaluates for m = 3, 4, 5, 8, 16, 40 and 100. No Lean theorem here states or uses the embedding or the ceiling. For 0 < alpha <= 2, the proof of Theorem 4 of arXiv:0806.4472v4 gives the isometric Hilbert embedding of sqrt(JD_alpha) for classical laws on a finite alphabet. The quantum results for sqrt(QJD_alpha) cover qubits (Theorem 5), pure states (Theorem 7) and, by simultaneous diagonalization and Theorem 4, mutually commuting states. C3 overstates the mixed-state scope."
   - title: "Metrics for More Than Two Points at Once"
     authors:
       - "David H. Wolpert"
@@ -241,19 +241,19 @@ alignment:
       lean: "GeneralizedJSDLowerBound.gjs_ge_const_mul_avg_pairwise_js"
       module: "Challenge"
       status: proved
-      note: "Main sharp lower bound: for every integer m >= 3, finite alphabet Fin k, and row-stochastic probability channel P, it01Const m * avgPairJSDist P <= gjsDist P."
+      note: "Main sharp lower bound: for every integer m >= 3, finite alphabet Fin k, and row-stochastic probability channel P, it01Const m * avgPairJSDist P <= gjsDist P. Challenge.lean states it with a sorry placeholder. The proof is in GeneralizedJSDLowerBound/LeaveOneOut.lean."
     - source: "C02 (Challenge.lean)"
       lean: "GeneralizedJSDLowerBound.it01_m2_identity"
       module: "Challenge"
       status: proved
-      note: "Exact m = 2 normalization: gjsDist P = avgPairJSDist P identically for every k and P : Fin 2 -> Fin k -> R."
+      note: "Exact m = 2 normalization: gjsDist P = avgPairJSDist P identically for every k and P : Fin 2 -> Fin k -> R. Challenge.lean states it with a sorry placeholder. The proof is in GeneralizedJSDLowerBound/Sharpness.lean."
     - source: "C03 (Challenge.lean)"
       lean: "GeneralizedJSDLowerBound.it01_coord_sharp_universal"
       module: "Challenge"
       status: proved
-      note: "Universal coordinate sharpness: for every m >= 3, the boundary vector (0, 1, ..., 1) attains gjsCoord m x = it01Const m * avgPairJSCoord m x and avgPairJSCoord m x = Real.log 2 / m."
+      note: "Universal coordinate sharpness: for every m >= 3, the boundary vector (0, 1, ..., 1) attains gjsCoord m x = it01Const m * avgPairJSCoord m x and avgPairJSCoord m x = Real.log 2 / m. Challenge.lean states it with a sorry placeholder. The proof is in GeneralizedJSDLowerBound/Sharpness.lean."
     - source: "C04 (Challenge.lean)"
       lean: "GeneralizedJSDLowerBound.it01_dist_sharp_universal"
       module: "Challenge"
       status: proved
-      note: "Universal distribution-level sharpness: for every m >= 3 and C > it01Const m, there exists a binary probability channel P : Fin m -> Fin 2 -> R with gjsDist P < C * avgPairJSDist P."
+      note: "Universal distribution-level sharpness: for every m >= 3 and C > it01Const m, there exists a binary probability channel P : Fin m -> Fin 2 -> R with gjsDist P < C * avgPairJSDist P. Challenge.lean states it with a sorry placeholder. The proof is in GeneralizedJSDLowerBound/Sharpness.lean."

@@ -1,6 +1,6 @@
 {
   "upload_type": "software",
-  "title": "Sharp lower bound comparing generalized and average pairwise Jensen-Shannon divergence",
+  "title": "Sharp pairwise lower bound for generalized JSD",
   "creators": [
     {
       "name": "Hughes, Tyler B.",

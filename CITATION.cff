@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use or cite this Lean 4 formalization, please cite it using the metadata below."
 type: software
-title: "Sharp lower bound comparing generalized and average pairwise Jensen-Shannon divergence"
+title: "Sharp pairwise lower bound for generalized JSD"
 authors:
   - family-names: "Hughes"
     given-names: "Tyler B."

@@ -4,9 +4,9 @@
   "files": [
     {
       "path": ".zenodo.json",
-      "source_sha256": "d0222787f8f69485610b88d1e005fbc88744e1cf982ba533bae254333eb9667b",
+      "source_sha256": "c9a31db3f8a2b120110d1647d3296c900d40fd56f9ed6eda5aed4b1be1bf2cfc",
       "source_lines": 74,
-      "reader_sha256": "1608c8edc6ca2e60c2a1272464f3427b0a24aeb3a26592292193c87f548b1baa",
+      "reader_sha256": "7bd138889a5517536b61260c006f4658725507fe14bfb071061f7b50a14e33cb",
       "reader_lines": 119,
       "summary": "standalone reader metadata export"
     },
@@ -59,7 +59,7 @@
     },
     {
       "path": "GeneralizedJSDLowerBound/receipt.json",
-      "source_sha256": "5cf0e04f87f906c862f4cfbe6562aa25934f26d0af1aad0e53529f86d8142301",
+      "source_sha256": "fa0d8f1f9a64790af9d581adfaa9ed0c58148cece0f5c7a395eb36be130a534f",
       "source_lines": 974,
       "reader_sha256": "9cb64dcd516f5e33b590be867a024e78d585dd756c956c268b694f3d99659caa",
       "reader_lines": 826,
@@ -67,17 +67,17 @@
     },
     {
       "path": "README.md",
-      "source_sha256": "e4b35c7677cbac4f343784674c7502ad21ac810df97211fcc9635c143e52d7ab",
-      "source_lines": 65,
-      "reader_sha256": "07231e7f78e0617a133a04ae99a7d9e5b819905713a32f2d7c985cc5d00f3c7f",
-      "reader_lines": 67,
+      "source_sha256": "7b909efd31942b76b690878ce2b5844f2a9ea6ecc0cacee19b2d30df46321449",
+      "source_lines": 67,
+      "reader_sha256": "34e1aa33513303e44b3ecfe2dd60d3088b759d7e21216f22f72c1235808ea0f9",
+      "reader_lines": 69,
       "summary": "reader checksum note added"
     },
     {
       "path": "formalization.yaml",
-      "source_sha256": "a2ada58cd46fe20a9885a8cefc3815b85a59bf7fdc15b67fb99aba460e80d90a",
+      "source_sha256": "2c37ffe551fcf7d80ab51191d85cc3398a4ab4acbede20a9d2113ab6f43d37e0",
       "source_lines": 259,
-      "reader_sha256": "c820bc0155dfecb210e1c56ad6ae2ce8c789c338c314fb0311a0c02f4af8387f",
+      "reader_sha256": "8ee2d99089624a8d69f826dfd5224934d82212904e494e75879d1e0b94b3636a",
       "reader_lines": 259,
       "summary": "standalone reader metadata export"
     },

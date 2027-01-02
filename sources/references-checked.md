@@ -3,6 +3,7 @@
 | Key | Work consulted | URL / DOI | Read depth | Use |
 |---|---|---|---|---|
 | `cirtoaje2011` | Vasile Cîrtoaje and Alina Simona Baiesu (published as Vasile Cirtoaje and Alina Baiesu), *An extension of Jensen's discrete inequality to half convex functions*, *Journal of Inequalities and Applications* **2011**, article 101 (13 pp.). | https://doi.org/10.1186/1029-242X-2011-101 | full text (publisher Open Access PDF, pp. 1–13) | `half_convex_sum` in `GeneralizedJSDLowerBound/LeaveOneOut.lean` (used via `loo_univariate_normalized` and `gjs_loo_step` in `coord_ineq_all` and `gjs_ge_const_mul_avg_pairwise_js`) adapts the sufficiency direction of the right-convex / half-convex discrete Jensen reduction — specifically the equal-weight, equality-mean specialization (`n + 1` variables on `[0, M]` with `n ≥ 1`, `s = 1`, and `M ≥ (n + 1) / n`) of the WRCF-Theorem (Section 2, eqs. (16)–(18); proof method in Section 4 via Lemma 2.1) and the right-convex case of the HCF-Theorem (Section 1, eqs. (5)–(6)) and WHCF-Theorem (Section 2, eqs. (22)–(24)) — proved in Lean by a self-contained argument. |
+| `kolchinsky2017` | Artemy Kolchinsky and Brendan D. Tracey, *Estimating Mixture Entropy with Pairwise Distances*, *Entropy* **19**(7) (2017), 361. | https://arxiv.org/abs/1706.02419v4 | full text (arXiv version 4) | Note C5 in `README.md` specializes the Bhattacharyya lower bound, equation (12), to one family of binary channels. No Lean theorem here states or uses it. |
 
 ```json
 {
@@ -35,6 +36,13 @@
       "opened": "https://doi.org/10.1186/1029-242X-2011-101",
       "edition": "Journal of Inequalities and Applications 2011, 2011:101, pp. 2–3 and 5–7",
       "words": "4 Proof of WRCF-Theorem ... By Jensen’s inequality, we have ∑_{i=k+1}^n pi f(xi) ≥ (pk+1 + · · · + pn)f(z) = (1 − q)f(z) ... Let yi, i = 1, 2, ..., k, defined by pxi + (1 − p)yi = s. ... Summing all these inequalities multiplied by pi/p, respectively, we get ∑_{i=1}^k pi f(xi) + ((1−p)/p) ∑_{i=1}^k pi f(yi) ≥ (q/p)f(s). Therefore, to prove (36), it suffices to show that (q/p)f(s) + (1 − q)f(z) ≥ ((1−p)/p) ∑_{i=1}^k pi f(yi) + f(S). (37) ... (37) is a consequence of Lemma 2.1"
+    },
+    {
+      "key": "kolchinsky2017",
+      "place": "Section III.B, equation (12)",
+      "opened": "https://arxiv.org/abs/1706.02419v4",
+      "edition": "arXiv version 4 of 22 August 2018, pp. 4–5",
+      "words": "Since any Chernoff α-divergence is a lower bound for the entropy, we write the particular case of Bhattacharyya-distance lower bound as H(X) ≥ ĤBD(X) := H(X|C) − ∑_i ci ln ∑_j cj e^{−BD(pi‖pj)}. (12)"
     }
   ]
 }
